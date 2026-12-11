@@ -24,14 +24,23 @@ jobs:
         run: |
           cl /nologo /Zi ${{ matrix.flags }} /EHsc /c crash.cpp
           link /nologo /DEBUG:FULL crash.obj /OUT:crash.exe /PDB:crash.pdb
+          cl 2> compiler.txt & type compiler.txt
 
-      - name: Run it
+      - name: Crash in local struct (mode 1)
         shell: cmd
-        run: crash.exe
+        run: |
+          crash.exe 1
+          move crash.dmp crash-struct.dmp
 
-      - name: Compiler version
+      - name: Crash in lambda (mode 2)
         shell: cmd
-        run: cl 2> compiler.txt & type compiler.txt
+        run: |
+          crash.exe 2
+          move crash.dmp crash-lambda.dmp
+
+      - name: Mangled symbol names in the object file
+        shell: cmd
+        run: dumpbin /nologo /symbols crash.obj | findstr /i "Run lambda SwitchText" > mangled.txt & type mangled.txt
 
       - uses: actions/upload-artifact@v4
         with:
@@ -40,4 +49,7 @@ jobs:
             crash.cpp
             crash.exe
             crash.pdb
+            crash-struct.dmp
+            crash-lambda.dmp
             compiler.txt
+            mangled.txt
