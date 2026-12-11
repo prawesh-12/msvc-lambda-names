@@ -1,0 +1,30 @@
+{
+  "platform": "native",
+  "debug_meta": {
+    "images": [
+      {
+        "type": "pe",
+        "code_id": "6b1be9bcba000",
+        "debug_id": "d6b91c2c-7b1b-4993-966b-69d23fe724f9-1",
+        "image_addr": "0x7ff737c00000",
+        "image_size": 761856,
+        "code_file": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.exe",
+        "debug_file": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.pdb"
+      }
+    ]
+  },
+  "exception": {
+    "values": [
+      {
+        "stacktrace": {
+          "frames": [
+            {
+              "instruction_addr": "0x7ff737c07403",
+              "function": "??$?RH@<lambda_f2fcc62622d0bff5b8b96feb5357ca4d>@@QEBA?A_PH@Z"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+== symbolicator-inline-lambda-no-pdb
+  missing	-	line -
+  missing	-	line -
+  missing	-	line -
+  missing	-	line -
+== symbolicator-inline-lambda-with-pdb
+  symbolicated	URGIHandler::SwitchText::__l2::<lambda_f2fcc62622d0bff5b8b96feb5357ca4d>::operator()(int) const	line 40
+  symbolicated	URGIHandler::SwitchText(int)	line 45
+  symbolicated	main(int, char**)	line 52
+  symbolicated	invoke_main()	line 78
+== symbolicator-inline-struct-no-pdb
+  missing	-	line -
+  missing	-	line -
+  missing	-	line -
+  missing	-	line -
+== symbolicator-inline-struct-with-pdb
+  symbolicated	URGIHandler::SwitchText::__l2::Local::Run(int)	line 32
+  symbolicated	URGIHandler::SwitchText(int)	line 44
+  symbolicated	main(int, char**)	line 52
+  symbolicated	invoke_main()	line 78
+== symbolicator-noinline-lambda-no-pdb
+  missing	-	line -
+  missing	-	line -
+  missing	-	line -
+  missing	-	line -
+== symbolicator-noinline-lambda-with-pdb
+  symbolicated	<lambda_f2fcc62622d0bff5b8b96feb5357ca4d>::operator()<int>(int) const	line 40
+  symbolicated	URGIHandler::SwitchText(int)	line 45
+  symbolicated	main(int, char**)	line 52
+  symbolicated	invoke_main()	line 78
+== symbolicator-noinline-struct-no-pdb
+  missing	-	line -
+  missing	-	line -
+  missing	-	line -
+  missing	-	line -
+== symbolicator-noinline-struct-with-pdb
+  symbolicated	`URGIHandler::SwitchText'::`2'::Local::Run(int)	line 32
+  symbolicated	URGIHandler::SwitchText(int)	line 44
+  symbolicated	main(int, char**)	line 52
+  symbolicated	invoke_main()	line 78

@@ -1,0 +1,10 @@
+== noinline-lambda-mangled-name
+  sent:     ??$?RH@<lambda_f2fcc62622d0bff5b8b96feb5357ca4d>@@QEBA?A_PH@Z
+  status:   missing
+  function: ??$?RH@<lambda_f2fcc62622d0bff5b8b96feb5357ca4d>@@QEBA?A_PH@Z
+  symbol:   null
+== noinline-struct-mangled-name
+  sent:     ?Run@Local@?1??SwitchText@URGIHandler@@QEAAXH@Z@QEAAXH@Z
+  status:   missing
+  function: `URGIHandler::SwitchText(int)'::`2'::Local::Run(int)
+  symbol:   ?Run@Local@?1??SwitchText@URGIHandler@@QEAAXH@Z@QEAAXH@Z

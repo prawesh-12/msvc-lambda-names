@@ -1,0 +1,58 @@
+[
+  {
+    "case": "struct: not inlined vs inlined (PDB)",
+    "a": "`URGIHandler::SwitchText'::`2'::Local::Run(int)",
+    "b": "URGIHandler::SwitchText::__l2::Local::Run(int)",
+    "grouping_a": "`URGIHandler::SwitchText'::`2'::Local::Run",
+    "grouping_b": "URGIHandler::SwitchText::__l2::Local::Run",
+    "same_for_grouping": false
+  },
+  {
+    "case": "struct: not inlined (PDB) vs demangled (no PDB)",
+    "a": "`URGIHandler::SwitchText'::`2'::Local::Run(int)",
+    "b": "`URGIHandler::SwitchText(int)'::`2'::Local::Run(int)",
+    "grouping_a": "`URGIHandler::SwitchText'::`2'::Local::Run",
+    "grouping_b": "`URGIHandler::SwitchText'::`2'::Local::Run",
+    "same_for_grouping": true
+  },
+  {
+    "case": "struct: inlined (PDB) vs demangled (no PDB)",
+    "a": "URGIHandler::SwitchText::__l2::Local::Run(int)",
+    "b": "`URGIHandler::SwitchText(int)'::`2'::Local::Run(int)",
+    "grouping_a": "URGIHandler::SwitchText::__l2::Local::Run",
+    "grouping_b": "`URGIHandler::SwitchText'::`2'::Local::Run",
+    "same_for_grouping": false
+  },
+  {
+    "case": "lambda: not inlined vs inlined (PDB)",
+    "a": "<lambda_f2fcc62622d0bff5b8b96feb5357ca4d>::operator()<int>(int) const",
+    "b": "URGIHandler::SwitchText::__l2::<lambda_f2fcc62622d0bff5b8b96feb5357ca4d>::operator()(int) const",
+    "grouping_a": "<lambda>::operator()<T>",
+    "grouping_b": "URGIHandler::SwitchText::__l2::<lambda>::operator()",
+    "same_for_grouping": false
+  },
+  {
+    "case": "lambda: not inlined (PDB) vs mangled (no PDB)",
+    "a": "<lambda_f2fcc62622d0bff5b8b96feb5357ca4d>::operator()<int>(int) const",
+    "b": "??$?RH@<lambda_f2fcc62622d0bff5b8b96feb5357ca4d>@@QEBA?A_PH@Z",
+    "grouping_a": "<lambda>::operator()<T>",
+    "grouping_b": "??$?RH@<lambda>@@QEBA?A_PH@Z",
+    "same_for_grouping": false
+  },
+  {
+    "case": "screenshot from issue (cut off in screenshot)",
+    "a": "URGIFriendsScrollingTextHandler::SwitchText::__l8::<T>::operator()()",
+    "b": "`URGIFriendsScrollingTextHandler::SwitchText'::`8'::<T>::operator()()",
+    "grouping_a": "URGIFriendsScrollingTextHandler::SwitchText::__l8::<T>::operator()",
+    "grouping_b": "`URGIFriendsScrollingTextHandler::SwitchText'::`8'::<T>::operator()",
+    "same_for_grouping": false
+  },
+  {
+    "case": "original issue text: only a leading backtick",
+    "a": "`someFunction",
+    "b": "someFunction",
+    "grouping_a": "`someFunction",
+    "grouping_b": "someFunction",
+    "same_for_grouping": false
+  }
+]

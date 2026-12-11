@@ -1,0 +1,9 @@
+038 00000000 SECT8  notype ()    External     | ?SwitchText@URGIHandler@@QEAAXH@Z (public: void __cdecl URGIHandler::SwitchText(int))
+039 00000000 SECT6  notype ()    External     | ?Run@Local@?1??SwitchText@URGIHandler@@QEAAXH@Z@QEAAXH@Z (public: void __cdecl `public: void __cdecl URGIHandler::SwitchText(int)'::`2'::Local::Run(int))
+03A 00000000 SECT4  notype ()    External     | ??$?RH@<lambda_f2fcc62622d0bff5b8b96feb5357ca4d>@@QEBA?A_PH@Z (public: auto __cdecl <lambda_f2fcc62622d0bff5b8b96feb5357ca4d>::operator()<int>(int)const )
+056 00000000 SECT1A notype       Static       | $unwind$?SwitchText@URGIHandler@@QEAAXH@Z
+059 00000000 SECT1B notype       Static       | $pdata$?SwitchText@URGIHandler@@QEAAXH@Z
+05C 00000000 SECT1C notype       Static       | $unwind$?Run@Local@?1??SwitchText@URGIHandler@@QEAAXH@Z@QEAAXH@Z
+05F 00000000 SECT1D notype       Static       | $pdata$?Run@Local@?1??SwitchText@URGIHandler@@QEAAXH@Z@QEAAXH@Z
+062 00000000 SECT1E notype       Static       | $unwind$??$?RH@<lambda_f2fcc62622d0bff5b8b96feb5357ca4d>@@QEBA?A_PH@Z
+065 00000000 SECT1F notype       Static       | $pdata$??$?RH@<lambda_f2fcc62622d0bff5b8b96feb5357ca4d>@@QEBA?A_PH@Z
