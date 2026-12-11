@@ -1,0 +1,44 @@
+name: build
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ilammy/msvc-dev-cmd@v1
+
+      - name: Build with MSVC
+        shell: cmd
+        run: |
+          cl /nologo /Zi /Od /EHsc /c crash.cpp
+          link /nologo /DEBUG:FULL crash.obj /OUT:crash.exe /PDB:crash.pdb
+
+      - name: Run it
+        shell: cmd
+        run: crash.exe
+
+      - name: Mangled names and how MSVC demangles them
+        shell: cmd
+        run: |
+          dumpbin /nologo /symbols crash.obj | findstr /i "lambda SwitchText FreeFunction" > mangled.txt
+          type mangled.txt
+          for /f "tokens=*" %%a in ('findstr /r /c:"| ?" mangled.txt') do @echo %%a >> mangled_lines.txt
+          echo ===== undname =====
+          for /f "tokens=2 delims=|" %%a in (mangled.txt) do @for /f "tokens=1" %%b in ("%%a") do @undname %%b >> undname.txt
+          type undname.txt
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: binaries
+          path: |
+            crash.cpp
+            crash.exe
+            crash.pdb
+            crash.obj
+            mangled.txt
+            undname.txt
