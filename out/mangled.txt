@@ -1,0 +1,19 @@
+02D 00000000 SECTC  notype ()    External     | ?SwitchText@URGIHandler@@QEAAXH@Z (public: void __cdecl URGIHandler::SwitchText(int))
+02E 00000000 SECT4  notype ()    External     | ??$?RH@<lambda_c70480445ee8cd2ee207160e47e9e455>@@QEBA?A_PH@Z (public: auto __cdecl <lambda_c70480445ee8cd2ee207160e47e9e455>::operator()<int>(int)const )
+02F 00000000 SECT8  notype ()    External     | ??R<lambda_422801aec7934c269f9e96228f810418>@@QEBA@XZ (public: __cdecl <lambda_422801aec7934c269f9e96228f810418>::operator()(void)const )
+030 00000000 SECT6  notype ()    External     | ??0<lambda_422801aec7934c269f9e96228f810418>@@QEAA@AEBH@Z (public: __cdecl <lambda_422801aec7934c269f9e96228f810418>::<lambda_422801aec7934c269f9e96228f810418>(int const &))
+031 00000000 SECTA  notype ()    External     | ??R<lambda_d97f1a689c5fcea5d0978856dbea9add>@@QEBA@H@Z (public: __cdecl <lambda_d97f1a689c5fcea5d0978856dbea9add>::operator()(int)const )
+032 00000000 SECT3  notype ()    External     | ?FreeFunction@@YAXH@Z (void __cdecl FreeFunction(int))
+033 00000040 SECT3  notype ()    Static       | ??R<lambda_96a2e9eff397bbcbb247d2e292c372b6>@@QEBA@H@Z (public: __cdecl <lambda_96a2e9eff397bbcbb247d2e292c372b6>::operator()(int)const )
+04B 00000000 SECT18 notype       Static       | $unwind$?SwitchText@URGIHandler@@QEAAXH@Z
+04E 00000000 SECT19 notype       Static       | $pdata$?SwitchText@URGIHandler@@QEAAXH@Z
+051 00000000 SECT1A notype       Static       | $unwind$??$?RH@<lambda_c70480445ee8cd2ee207160e47e9e455>@@QEBA?A_PH@Z
+054 00000000 SECT1B notype       Static       | $pdata$??$?RH@<lambda_c70480445ee8cd2ee207160e47e9e455>@@QEBA?A_PH@Z
+057 00000000 SECT1C notype       Static       | $unwind$??R<lambda_422801aec7934c269f9e96228f810418>@@QEBA@XZ
+05A 00000000 SECT1D notype       Static       | $pdata$??R<lambda_422801aec7934c269f9e96228f810418>@@QEBA@XZ
+05D 00000000 SECT1E notype       Static       | $unwind$??R<lambda_d97f1a689c5fcea5d0978856dbea9add>@@QEBA@H@Z
+060 00000000 SECT1F notype       Static       | $pdata$??R<lambda_d97f1a689c5fcea5d0978856dbea9add>@@QEBA@H@Z
+063 00000000 SECT20 notype       Static       | $unwind$?FreeFunction@@YAXH@Z
+066 00000000 SECT21 notype       Static       | $pdata$?FreeFunction@@YAXH@Z
+067 00000008 SECT20 notype       Static       | $unwind$??R<lambda_96a2e9eff397bbcbb247d2e292c372b6>@@QEBA@H@Z
+068 0000000C SECT21 notype       Static       | $pdata$??R<lambda_96a2e9eff397bbcbb247d2e292c372b6>@@QEBA@H@Z
