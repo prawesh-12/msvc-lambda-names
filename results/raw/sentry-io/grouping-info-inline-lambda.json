@@ -1,0 +1,568 @@
+{
+  "grouping_config": "newstyle:2026-01-20",
+  "variants": {
+    "app_exception_stacktrace": {
+      "type": "component",
+      "key": "app_exception_stacktrace",
+      "description": "exception stacktrace — in-app frames",
+      "hash": null,
+      "hint": "ignored because system exception takes precedence",
+      "contributes": false,
+      "component": {
+        "id": "app",
+        "name": "in-app",
+        "contributes": false,
+        "hint": "ignored because system exception takes precedence",
+        "values": [
+          {
+            "id": "exception",
+            "name": "exception",
+            "contributes": false,
+            "hint": "ignored because this variant does not have a contributing stacktrace, but the system variant does",
+            "values": [
+              {
+                "id": "type",
+                "name": null,
+                "contributes": false,
+                "hint": "ignored because exception is synthetic",
+                "values": [
+                  "EXCEPTION_ACCESS_VIOLATION_WRITE / 0x34"
+                ]
+              },
+              {
+                "id": "value",
+                "name": null,
+                "contributes": true,
+                "hint": "stripped event-specific values",
+                "values": [
+                  "Fatal Error: EXCEPTION_ACCESS_VIOLATION_WRITE / <hex>"
+                ]
+              },
+              {
+                "id": "stacktrace",
+                "name": "stacktrace",
+                "contributes": false,
+                "hint": "ignored because it contains no in-app frames",
+                "values": [
+                  {
+                    "id": "frame",
+                    "name": null,
+                    "contributes": false,
+                    "hint": "non app frame",
+                    "values": [
+                      {
+                        "id": "module",
+                        "name": null,
+                        "contributes": false,
+                        "hint": null,
+                        "values": []
+                      },
+                      {
+                        "id": "filename",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "crash.cpp"
+                        ]
+                      },
+                      {
+                        "id": "function",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "URGIHandler::SwitchText::__l2::<lambda>::operator()"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "frame",
+                    "name": null,
+                    "contributes": false,
+                    "hint": "non app frame",
+                    "values": [
+                      {
+                        "id": "module",
+                        "name": null,
+                        "contributes": false,
+                        "hint": null,
+                        "values": []
+                      },
+                      {
+                        "id": "filename",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "crash.cpp"
+                        ]
+                      },
+                      {
+                        "id": "function",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "URGIHandler::SwitchText"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "frame",
+                    "name": null,
+                    "contributes": false,
+                    "hint": "non app frame",
+                    "values": [
+                      {
+                        "id": "module",
+                        "name": null,
+                        "contributes": false,
+                        "hint": null,
+                        "values": []
+                      },
+                      {
+                        "id": "filename",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "crash.cpp"
+                        ]
+                      },
+                      {
+                        "id": "function",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "main"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "frame",
+                    "name": null,
+                    "contributes": false,
+                    "hint": "non app frame",
+                    "values": [
+                      {
+                        "id": "module",
+                        "name": null,
+                        "contributes": false,
+                        "hint": null,
+                        "values": []
+                      },
+                      {
+                        "id": "filename",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "exe_common.inl"
+                        ]
+                      },
+                      {
+                        "id": "function",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "invoke_main"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "frame",
+                    "name": null,
+                    "contributes": false,
+                    "hint": "non app frame",
+                    "values": [
+                      {
+                        "id": "module",
+                        "name": null,
+                        "contributes": false,
+                        "hint": null,
+                        "values": []
+                      },
+                      {
+                        "id": "filename",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "exe_common.inl"
+                        ]
+                      },
+                      {
+                        "id": "function",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "__scrt_common_main_seh"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "frame",
+                    "name": null,
+                    "contributes": false,
+                    "hint": "non app frame",
+                    "values": [
+                      {
+                        "id": "module",
+                        "name": null,
+                        "contributes": false,
+                        "hint": null,
+                        "values": []
+                      },
+                      {
+                        "id": "filename",
+                        "name": null,
+                        "contributes": false,
+                        "hint": null,
+                        "values": []
+                      },
+                      {
+                        "id": "function",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "BaseThreadInitThunk"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "frame",
+                    "name": null,
+                    "contributes": false,
+                    "hint": "non app frame",
+                    "values": [
+                      {
+                        "id": "module",
+                        "name": null,
+                        "contributes": false,
+                        "hint": null,
+                        "values": []
+                      },
+                      {
+                        "id": "filename",
+                        "name": null,
+                        "contributes": false,
+                        "hint": null,
+                        "values": []
+                      },
+                      {
+                        "id": "function",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "RtlUserThreadStart"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "threads",
+            "name": "thread",
+            "contributes": false,
+            "hint": "ignored because thread has no stacktrace",
+            "values": []
+          }
+        ]
+      },
+      "hashMismatch": false
+    },
+    "system_exception_stacktrace": {
+      "type": "component",
+      "key": "system_exception_stacktrace",
+      "description": "exception stacktrace — all frames",
+      "hash": "9c7f3623830cf9b5b83a595f6a606f40",
+      "hint": null,
+      "contributes": true,
+      "component": {
+        "id": "system",
+        "name": null,
+        "contributes": true,
+        "hint": null,
+        "values": [
+          {
+            "id": "exception",
+            "name": "exception",
+            "contributes": true,
+            "hint": null,
+            "values": [
+              {
+                "id": "type",
+                "name": null,
+                "contributes": false,
+                "hint": "ignored because exception is synthetic",
+                "values": [
+                  "EXCEPTION_ACCESS_VIOLATION_WRITE / 0x34"
+                ]
+              },
+              {
+                "id": "value",
+                "name": null,
+                "contributes": false,
+                "hint": "ignored because stacktrace takes precedence",
+                "values": [
+                  "Fatal Error: EXCEPTION_ACCESS_VIOLATION_WRITE / <hex>"
+                ]
+              },
+              {
+                "id": "stacktrace",
+                "name": "stacktrace",
+                "contributes": true,
+                "hint": null,
+                "values": [
+                  {
+                    "id": "frame",
+                    "name": null,
+                    "contributes": false,
+                    "hint": "ignored by built-in stacktrace rule (category:indirection -group)",
+                    "values": [
+                      {
+                        "id": "module",
+                        "name": null,
+                        "contributes": false,
+                        "hint": null,
+                        "values": []
+                      },
+                      {
+                        "id": "filename",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "crash.cpp"
+                        ]
+                      },
+                      {
+                        "id": "function",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "URGIHandler::SwitchText::__l2::<lambda>::operator()"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "frame",
+                    "name": null,
+                    "contributes": true,
+                    "hint": null,
+                    "values": [
+                      {
+                        "id": "module",
+                        "name": null,
+                        "contributes": false,
+                        "hint": null,
+                        "values": []
+                      },
+                      {
+                        "id": "filename",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "crash.cpp"
+                        ]
+                      },
+                      {
+                        "id": "function",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "URGIHandler::SwitchText"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "frame",
+                    "name": null,
+                    "contributes": true,
+                    "hint": null,
+                    "values": [
+                      {
+                        "id": "module",
+                        "name": null,
+                        "contributes": false,
+                        "hint": null,
+                        "values": []
+                      },
+                      {
+                        "id": "filename",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "crash.cpp"
+                        ]
+                      },
+                      {
+                        "id": "function",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "main"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "frame",
+                    "name": null,
+                    "contributes": false,
+                    "hint": "ignored by built-in stacktrace rule (category:threadbase -group v-group)",
+                    "values": [
+                      {
+                        "id": "module",
+                        "name": null,
+                        "contributes": false,
+                        "hint": null,
+                        "values": []
+                      },
+                      {
+                        "id": "filename",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "exe_common.inl"
+                        ]
+                      },
+                      {
+                        "id": "function",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "invoke_main"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "frame",
+                    "name": null,
+                    "contributes": false,
+                    "hint": "ignored by built-in stacktrace rule (category:threadbase -group v-group)",
+                    "values": [
+                      {
+                        "id": "module",
+                        "name": null,
+                        "contributes": false,
+                        "hint": null,
+                        "values": []
+                      },
+                      {
+                        "id": "filename",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "exe_common.inl"
+                        ]
+                      },
+                      {
+                        "id": "function",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "__scrt_common_main_seh"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "frame",
+                    "name": null,
+                    "contributes": false,
+                    "hint": "ignored by built-in stacktrace rule (category:threadbase -group v-group)",
+                    "values": [
+                      {
+                        "id": "module",
+                        "name": null,
+                        "contributes": false,
+                        "hint": null,
+                        "values": []
+                      },
+                      {
+                        "id": "filename",
+                        "name": null,
+                        "contributes": false,
+                        "hint": null,
+                        "values": []
+                      },
+                      {
+                        "id": "function",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "BaseThreadInitThunk"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "frame",
+                    "name": null,
+                    "contributes": false,
+                    "hint": "ignored by built-in stacktrace rule (category:threadbase -group v-group)",
+                    "values": [
+                      {
+                        "id": "module",
+                        "name": null,
+                        "contributes": false,
+                        "hint": null,
+                        "values": []
+                      },
+                      {
+                        "id": "filename",
+                        "name": null,
+                        "contributes": false,
+                        "hint": null,
+                        "values": []
+                      },
+                      {
+                        "id": "function",
+                        "name": null,
+                        "contributes": true,
+                        "hint": null,
+                        "values": [
+                          "RtlUserThreadStart"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "hashMismatch": false
+    }
+  }
+}

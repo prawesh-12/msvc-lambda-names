@@ -1,0 +1,185 @@
+[
+  {
+    "case": "screenshot-names-short-stack",
+    "A": {
+      "event_id": "91a90a9af4b64a8b8b4847567798bb69",
+      "top_frames": [
+        "main",
+        "URGIFriendsScrollingTextHandler::SwitchText",
+        "URGIFriendsScrollingTextHandler::SwitchText::__l8::<T>::operator()"
+      ],
+      "group": "7894739361",
+      "hash": [
+        "17a5c9ba0d37de17b4a5bd732a5db2b0"
+      ],
+      "variant": [
+        "app_exception_stacktrace"
+      ]
+    },
+    "B": {
+      "event_id": "9b2985fefec148b8b2ef1520c5be4483",
+      "top_frames": [
+        "main",
+        "URGIFriendsScrollingTextHandler::SwitchText",
+        "`URGIFriendsScrollingTextHandler::SwitchText'::`8'::<T>::operator()"
+      ],
+      "group": "7894739361",
+      "hash": [
+        "17a5c9ba0d37de17b4a5bd732a5db2b0"
+      ],
+      "variant": [
+        "app_exception_stacktrace"
+      ]
+    },
+    "hashes": {
+      "7894739361": [
+        {
+          "id": "17a5c9ba0d37de17b4a5bd732a5db2b0",
+          "mergedBySeer": false,
+          "seerMatchDistance": null
+        }
+      ]
+    }
+  },
+  {
+    "case": "backtick-only-long-stack",
+    "A": {
+      "event_id": "672d653265164d19ad41bb524276f566",
+      "top_frames": [
+        "UBacktickWidget::NativeTick",
+        "UBacktickWidget::UpdateText",
+        "`FBacktickHelper::Run"
+      ],
+      "group": "7894741143",
+      "hash": [
+        "246562faf0c08cf9b3fb4c03003df5e2"
+      ],
+      "variant": [
+        "app_exception_stacktrace"
+      ]
+    },
+    "B": {
+      "event_id": "90a5a71b99e04f41ae227eac5f81ab56",
+      "top_frames": [
+        "UBacktickWidget::NativeTick",
+        "UBacktickWidget::UpdateText",
+        "FBacktickHelper::Run"
+      ],
+      "group": "7894741143",
+      "hash": [
+        "12ee7e414f1b4f4386e0bcabcfa0fa22"
+      ],
+      "variant": [
+        "app_exception_stacktrace"
+      ]
+    },
+    "hashes": {
+      "7894741143": [
+        {
+          "id": "12ee7e414f1b4f4386e0bcabcfa0fa22",
+          "mergedBySeer": true,
+          "seerMatchDistance": 0.001174628734588623
+        },
+        {
+          "id": "246562faf0c08cf9b3fb4c03003df5e2",
+          "mergedBySeer": false,
+          "seerMatchDistance": null
+        }
+      ]
+    }
+  },
+  {
+    "case": "struct-names-long-stack",
+    "A": {
+      "event_id": "2b25947c1b044890b038a69d436abc85",
+      "top_frames": [
+        "UScrollWidget::UpdateText",
+        "UScrollHandler::SwitchText",
+        "`UScrollHandler::SwitchText'::`2'::FLocal::Run"
+      ],
+      "group": "7894743119",
+      "hash": [
+        "bbfcaddd21208b471d3ff82d6727f776"
+      ],
+      "variant": [
+        "app_exception_stacktrace"
+      ]
+    },
+    "B": {
+      "event_id": "99311a36187448c494c79d46cd637f0b",
+      "top_frames": [
+        "UScrollWidget::UpdateText",
+        "UScrollHandler::SwitchText",
+        "UScrollHandler::SwitchText::__l2::FLocal::Run"
+      ],
+      "group": "7894743119",
+      "hash": [
+        "4ed8ed432099b8a61b752c2c62beb3f1"
+      ],
+      "variant": [
+        "app_exception_stacktrace"
+      ]
+    },
+    "hashes": {
+      "7894743119": [
+        {
+          "id": "4ed8ed432099b8a61b752c2c62beb3f1",
+          "mergedBySeer": true,
+          "seerMatchDistance": 0.009791553020477295
+        },
+        {
+          "id": "bbfcaddd21208b471d3ff82d6727f776",
+          "mergedBySeer": false,
+          "seerMatchDistance": null
+        }
+      ]
+    }
+  },
+  {
+    "case": "three-frames-differ-long-stack",
+    "A": {
+      "event_id": "ff45562383ea43bab4f5933e12a42cc6",
+      "top_frames": [
+        "`UChatPanel::Refresh'::`2'::FRowBuilder::Build",
+        "`UChatPanel::Refresh'::`2'::FRowBuilder::AddLine",
+        "`UChatPanel::Refresh'::`2'::FRowBuilder::Measure"
+      ],
+      "group": "7894744943",
+      "hash": [
+        "d1b0414c437c4ecd5e3a30d037faafa4"
+      ],
+      "variant": [
+        "app_exception_stacktrace"
+      ]
+    },
+    "B": {
+      "event_id": "4fc0266cd74b44a689e7c26c5934e460",
+      "top_frames": [
+        "UChatPanel::Refresh::__l2::FRowBuilder::Build",
+        "UChatPanel::Refresh::__l2::FRowBuilder::AddLine",
+        "UChatPanel::Refresh::__l2::FRowBuilder::Measure"
+      ],
+      "group": "7894744943",
+      "hash": [
+        "93ca38a6ed1a8831d5535745eff89319"
+      ],
+      "variant": [
+        "app_exception_stacktrace"
+      ]
+    },
+    "hashes": {
+      "7894744943": [
+        {
+          "id": "93ca38a6ed1a8831d5535745eff89319",
+          "mergedBySeer": true,
+          "seerMatchDistance": 0.006447553634643555
+        },
+        {
+          "id": "d1b0414c437c4ecd5e3a30d037faafa4",
+          "mergedBySeer": false,
+          "seerMatchDistance": null
+        }
+      ]
+    }
+  }
+]

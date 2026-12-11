@@ -1,0 +1,2528 @@
+[
+  {
+    "id": "c26da2511bb2214eae60c988bb9a7e42",
+    "latestEvent": {
+      "id": "4665011f9e174e3490db4bf846a28d12",
+      "groupID": "7894735988",
+      "eventID": "4665011f9e174e3490db4bf846a28d12",
+      "projectID": "4512583135264768",
+      "size": 24604,
+      "entries": [
+        {
+          "data": {
+            "values": [
+              {
+                "type": "EXCEPTION_ACCESS_VIOLATION_WRITE / 0x10",
+                "value": "Fatal Error: EXCEPTION_ACCESS_VIOLATION_WRITE / 0x10",
+                "mechanism": {
+                  "type": "minidump",
+                  "synthetic": true,
+                  "handled": false
+                },
+                "threadId": 4592,
+                "module": null,
+                "stacktrace": {
+                  "frames": [
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\ntdll.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffdbd4ff2bb",
+                      "symbolAddr": null,
+                      "function": "RtlUserThreadStart",
+                      "rawFunction": null,
+                      "symbol": "RtlUserThreadStart",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\kernel32.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffdbb70dd36",
+                      "symbolAddr": null,
+                      "function": "BaseThreadInitThunk",
+                      "rawFunction": null,
+                      "symbol": "BaseThreadInitThunk",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": "exe_common.inl",
+                      "absPath": "F:\\1\\s\\src\\vctools\\crt\\vcstartup\\src\\startup\\exe_common.inl",
+                      "module": null,
+                      "package": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.exe",
+                      "platform": null,
+                      "instructionAddr": "0x7ff737c0785e",
+                      "symbolAddr": null,
+                      "function": "__scrt_common_main_seh",
+                      "rawFunction": "__scrt_common_main_seh()",
+                      "symbol": "__scrt_common_main_seh()",
+                      "context": [],
+                      "lineNo": 288,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": "exe_common.inl",
+                      "absPath": "F:\\1\\s\\src\\vctools\\crt\\vcstartup\\src\\startup\\exe_common.inl",
+                      "module": null,
+                      "package": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.exe",
+                      "platform": null,
+                      "instructionAddr": "0x7ff737c0785e",
+                      "symbolAddr": null,
+                      "function": "invoke_main",
+                      "rawFunction": "invoke_main()",
+                      "symbol": "invoke_main()",
+                      "context": [],
+                      "lineNo": 78,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": "crash.cpp",
+                      "absPath": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.cpp",
+                      "module": null,
+                      "package": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.exe",
+                      "platform": null,
+                      "instructionAddr": "0x7ff737c0736d",
+                      "symbolAddr": null,
+                      "function": "main",
+                      "rawFunction": "main(int, char**)",
+                      "symbol": "main(int, char**)",
+                      "context": [],
+                      "lineNo": 52,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": "crash.cpp",
+                      "absPath": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.cpp",
+                      "module": null,
+                      "package": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.exe",
+                      "platform": null,
+                      "instructionAddr": "0x7ff737c074d4",
+                      "symbolAddr": null,
+                      "function": "URGIHandler::SwitchText",
+                      "rawFunction": "URGIHandler::SwitchText(int)",
+                      "symbol": "URGIHandler::SwitchText(int)",
+                      "context": [],
+                      "lineNo": 44,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": "crash.cpp",
+                      "absPath": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.cpp",
+                      "module": null,
+                      "package": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.exe",
+                      "platform": null,
+                      "instructionAddr": "0x7ff737c07463",
+                      "symbolAddr": null,
+                      "function": "`URGIHandler::SwitchText'::`2'::Local::Run",
+                      "rawFunction": "`URGIHandler::SwitchText'::`2'::Local::Run(int)",
+                      "symbol": "`URGIHandler::SwitchText'::`2'::Local::Run(int)",
+                      "context": [],
+                      "lineNo": 32,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "context",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    }
+                  ],
+                  "framesOmitted": null,
+                  "registers": {
+                    "r10": "0x260aeffc50",
+                    "r11": "0x260aeffc70",
+                    "r12": "0x0",
+                    "r13": "0x0",
+                    "r14": "0x0",
+                    "r15": "0x0",
+                    "r8": "0x7ffffffffffffffc",
+                    "r9": "0xa",
+                    "rax": "0x7",
+                    "rbp": "0x0",
+                    "rbx": "0x16d44d18db0",
+                    "rcx": "0x4",
+                    "rdi": "0x260aeffe61",
+                    "rdx": "0x0",
+                    "rip": "0x7ff737c07463",
+                    "rsi": "0x0",
+                    "rsp": "0x260aeffe10"
+                  },
+                  "hasSystemFrames": false
+                },
+                "rawStacktrace": null,
+                "rawValue": null,
+                "rawModule": null,
+                "rawType": null
+              }
+            ],
+            "hasSystemFrames": false,
+            "excOmitted": null
+          },
+          "type": "exception"
+        },
+        {
+          "data": {
+            "values": [
+              {
+                "id": 4592,
+                "current": false,
+                "crashed": true,
+                "name": null,
+                "state": null,
+                "heldLocks": null,
+                "stacktrace": null,
+                "rawStacktrace": null
+              },
+              {
+                "id": 4548,
+                "current": false,
+                "crashed": false,
+                "name": null,
+                "state": null,
+                "heldLocks": null,
+                "stacktrace": {
+                  "frames": [
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\ntdll.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffdbd4ff2bb",
+                      "symbolAddr": null,
+                      "function": "RtlUserThreadStart",
+                      "rawFunction": null,
+                      "symbol": "RtlUserThreadStart",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\kernel32.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffdbb70dd36",
+                      "symbolAddr": null,
+                      "function": "BaseThreadInitThunk",
+                      "rawFunction": null,
+                      "symbol": "BaseThreadInitThunk",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\ntdll.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffdbd544944",
+                      "symbolAddr": null,
+                      "function": "TppWorkerThread",
+                      "rawFunction": null,
+                      "symbol": "TppWorkerThread",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\ntdll.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffdbd625f04",
+                      "symbolAddr": null,
+                      "function": "ZwWaitForWorkViaWorkerFactory",
+                      "rawFunction": null,
+                      "symbol": "ZwWaitForWorkViaWorkerFactory",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "context",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    }
+                  ],
+                  "framesOmitted": null,
+                  "registers": {
+                    "r10": "0xac",
+                    "r11": "0xac",
+                    "r12": "0x0",
+                    "r13": "0x7ffdbd53f840",
+                    "r14": "0x7ffdbd5465a0",
+                    "r15": "0x7ffdbd543bd0",
+                    "r8": "0x10",
+                    "r9": "0x260afffaf8",
+                    "rax": "0x1e6",
+                    "rbp": "0x0",
+                    "rbx": "0x16d44d0a410",
+                    "rcx": "0xac",
+                    "rdi": "0x16d44d09a90",
+                    "rdx": "0x16d44d0a090",
+                    "rip": "0x7ffdbd625f04",
+                    "rsi": "0x1",
+                    "rsp": "0x260afffa98"
+                  },
+                  "hasSystemFrames": false
+                },
+                "rawStacktrace": null
+              },
+              {
+                "id": 4272,
+                "current": false,
+                "crashed": false,
+                "name": null,
+                "state": null,
+                "heldLocks": null,
+                "stacktrace": {
+                  "frames": [
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\ntdll.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffdbd4ff2bb",
+                      "symbolAddr": null,
+                      "function": "RtlUserThreadStart",
+                      "rawFunction": null,
+                      "symbol": "RtlUserThreadStart",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\kernel32.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffdbb70dd36",
+                      "symbolAddr": null,
+                      "function": "BaseThreadInitThunk",
+                      "rawFunction": null,
+                      "symbol": "BaseThreadInitThunk",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\ntdll.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffdbd544944",
+                      "symbolAddr": null,
+                      "function": "TppWorkerThread",
+                      "rawFunction": null,
+                      "symbol": "TppWorkerThread",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\ntdll.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffdbd625f04",
+                      "symbolAddr": null,
+                      "function": "ZwWaitForWorkViaWorkerFactory",
+                      "rawFunction": null,
+                      "symbol": "ZwWaitForWorkViaWorkerFactory",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "context",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    }
+                  ],
+                  "framesOmitted": null,
+                  "registers": {
+                    "r10": "0xac",
+                    "r11": "0xac",
+                    "r12": "0x0",
+                    "r13": "0x7ffdbd53f840",
+                    "r14": "0x7ffdbd5465a0",
+                    "r15": "0x7ffdbd543bd0",
+                    "r8": "0x10",
+                    "r9": "0x260b0ff6c8",
+                    "rax": "0x1e6",
+                    "rbp": "0x0",
+                    "rbx": "0x16d44d0c0b0",
+                    "rcx": "0xac",
+                    "rdi": "0x16d44d09a90",
+                    "rdx": "0x16d44d0bd30",
+                    "rip": "0x7ffdbd625f04",
+                    "rsi": "0x1",
+                    "rsp": "0x260b0ff668"
+                  },
+                  "hasSystemFrames": false
+                },
+                "rawStacktrace": null
+              },
+              {
+                "id": 6540,
+                "current": false,
+                "crashed": false,
+                "name": null,
+                "state": null,
+                "heldLocks": null,
+                "stacktrace": {
+                  "frames": [
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\ntdll.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffdbd4ff2bb",
+                      "symbolAddr": null,
+                      "function": "RtlUserThreadStart",
+                      "rawFunction": null,
+                      "symbol": "RtlUserThreadStart",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\kernel32.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffdbb70dd36",
+                      "symbolAddr": null,
+                      "function": "BaseThreadInitThunk",
+                      "rawFunction": null,
+                      "symbol": "BaseThreadInitThunk",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\ntdll.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffdbd544944",
+                      "symbolAddr": null,
+                      "function": "TppWorkerThread",
+                      "rawFunction": null,
+                      "symbol": "TppWorkerThread",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\ntdll.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffdbd625f04",
+                      "symbolAddr": null,
+                      "function": "ZwWaitForWorkViaWorkerFactory",
+                      "rawFunction": null,
+                      "symbol": "ZwWaitForWorkViaWorkerFactory",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "context",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    }
+                  ],
+                  "framesOmitted": null,
+                  "registers": {
+                    "r10": "0xac",
+                    "r11": "0xac",
+                    "r12": "0x0",
+                    "r13": "0x7ffdbd53f840",
+                    "r14": "0x7ffdbd5465a0",
+                    "r15": "0x7ffdbd543bd0",
+                    "r8": "0x10",
+                    "r9": "0x260b1ff948",
+                    "rax": "0x1e6",
+                    "rbp": "0x0",
+                    "rbx": "0x16d44d0cef0",
+                    "rcx": "0xac",
+                    "rdi": "0x16d44d09a90",
+                    "rdx": "0x16d44d0cb70",
+                    "rip": "0x7ffdbd625f04",
+                    "rsi": "0x1",
+                    "rsp": "0x260b1ff8e8"
+                  },
+                  "hasSystemFrames": false
+                },
+                "rawStacktrace": null
+              }
+            ]
+          },
+          "type": "threads"
+        },
+        {
+          "data": {
+            "images": [
+              {
+                "code_id": "6b1be9bcba000",
+                "code_file": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.exe",
+                "debug_id": "d6b91c2c-7b1b-4993-966b-69d23fe724f9-1",
+                "debug_file": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.pdb",
+                "arch": "x86_64",
+                "image_addr": "0x7ff737c00000",
+                "image_size": 761856,
+                "candidates": [
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:android",
+                    "source_name": "Android"
+                  },
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:ios",
+                    "source_name": "Apple"
+                  },
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:microsoft",
+                    "source_name": "Microsoft"
+                  },
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:nuget",
+                    "source_name": "NuGet.org"
+                  },
+                  {
+                    "download": {
+                      "features": {
+                        "has_debug_info": false,
+                        "has_sources": false,
+                        "has_symbols": false,
+                        "has_unwind_info": true
+                      },
+                      "status": "ok"
+                    },
+                    "location": "sentry://project_debug_file/1294639527",
+                    "source": "sentry:project",
+                    "source_name": "Sentry",
+                    "unwind": {
+                      "status": "ok"
+                    }
+                  },
+                  {
+                    "debug": {
+                      "status": "ok"
+                    },
+                    "download": {
+                      "features": {
+                        "has_debug_info": true,
+                        "has_sources": false,
+                        "has_symbols": true,
+                        "has_unwind_info": false
+                      },
+                      "status": "ok"
+                    },
+                    "location": "sentry://project_debug_file/1294639529",
+                    "source": "sentry:project",
+                    "source_name": "Sentry"
+                  }
+                ],
+                "debug_status": "found",
+                "features": {
+                  "has_debug_info": true,
+                  "has_sources": false,
+                  "has_symbols": true,
+                  "has_unwind_info": true
+                },
+                "unwind_status": "found",
+                "type": "pe"
+              },
+              {
+                "code_id": "6a63366324c000",
+                "code_file": "C:\\Windows\\System32\\dbghelp.dll",
+                "debug_id": "dd44d39f-aa34-7e38-8971-415fe6740bfc-1",
+                "debug_file": "dbghelp.pdb",
+                "image_addr": "0x7ffd8ee50000",
+                "image_size": 2408448,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "879cd5a0b000",
+                "code_file": "C:\\Windows\\System32\\version.dll",
+                "debug_id": "440dd63b-e2b0-21f8-0fd0-c78ef0aecef2-1",
+                "debug_file": "version.pdb",
+                "image_addr": "0x7ffdae450000",
+                "image_size": 45056,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "c2b53ef73c000",
+                "code_file": "C:\\Windows\\System32\\dbgcore.dll",
+                "debug_id": "dbf46559-64d2-d373-c1f8-a86d7864735e-1",
+                "debug_file": "dbgcore.pdb",
+                "image_addr": "0x7ffdae530000",
+                "image_size": 245760,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "b6aa6d219e000",
+                "code_file": "C:\\Windows\\System32\\apphelp.dll",
+                "debug_id": "799f5824-23ca-881b-fe2b-76b6f8846e48-1",
+                "debug_file": "apphelp.pdb",
+                "image_addr": "0x7ffdb5e80000",
+                "image_size": 647168,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "54873383ac000",
+                "code_file": "C:\\Windows\\System32\\bcryptPrimitives.dll",
+                "debug_id": "c4ad2e2a-01a2-edde-4b3a-18770e8a920e-1",
+                "debug_file": "bcryptprimitives.pdb",
+                "image_addr": "0x7ffdba5c0000",
+                "image_size": 704512,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "2c17f02f14b000",
+                "code_file": "C:\\Windows\\System32\\ucrtbase.dll",
+                "debug_id": "21a706b1-a9be-40e0-444c-2968801f0486-1",
+                "debug_file": "ucrtbase.pdb",
+                "image_addr": "0x7ffdba680000",
+                "image_size": 1355776,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "cc3f00e0a3000",
+                "code_file": "C:\\Windows\\System32\\msvcp_win.dll",
+                "debug_id": "c4df373c-9155-2215-cb75-31705ec65fc4-1",
+                "debug_file": "msvcp_win.pdb",
+                "image_addr": "0x7ffdba940000",
+                "image_size": 667648,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "ea72bec63ec000",
+                "code_file": "C:\\Windows\\System32\\KERNELBASE.dll",
+                "debug_id": "07d8ea33-cf0e-3f70-92b1-232d0388ab16-1",
+                "debug_file": "kernelbase.pdb",
+                "image_addr": "0x7ffdbac40000",
+                "image_size": 4112384,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "2cb37f66118000",
+                "code_file": "C:\\Windows\\System32\\rpcrt4.dll",
+                "debug_id": "9f1196c0-694a-7451-11c3-ab4f1d21b8b7-1",
+                "debug_file": "rpcrt4.pdb",
+                "image_addr": "0x7ffdbb290000",
+                "image_size": 1146880,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "853d378ab5000",
+                "code_file": "C:\\Windows\\System32\\advapi32.dll",
+                "debug_id": "55f752d1-5403-8a08-2a01-782444b13dc1-1",
+                "debug_file": "advapi32.pdb",
+                "image_addr": "0x7ffdbb3b0000",
+                "image_size": 741376,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "a5b9483ac9000",
+                "code_file": "C:\\Windows\\System32\\kernel32.dll",
+                "debug_id": "648714cf-820e-810c-154e-4249e8d4cc94-1",
+                "debug_file": "kernel32.pdb",
+                "arch": "x86_64",
+                "image_addr": "0x7ffdbb6e0000",
+                "image_size": 823296,
+                "candidates": [
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:android",
+                    "source_name": "Android"
+                  },
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:ios",
+                    "source_name": "Apple"
+                  },
+                  {
+                    "download": {
+                      "features": {
+                        "has_debug_info": false,
+                        "has_sources": false,
+                        "has_symbols": true,
+                        "has_unwind_info": true
+                      },
+                      "status": "ok"
+                    },
+                    "source": "sentry:microsoft",
+                    "source_name": "Microsoft",
+                    "unwind": {
+                      "status": "ok"
+                    }
+                  },
+                  {
+                    "debug": {
+                      "status": "ok"
+                    },
+                    "download": {
+                      "features": {
+                        "has_debug_info": true,
+                        "has_sources": false,
+                        "has_symbols": true,
+                        "has_unwind_info": false
+                      },
+                      "status": "ok"
+                    },
+                    "source": "sentry:microsoft",
+                    "source_name": "Microsoft"
+                  },
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:nuget",
+                    "source_name": "NuGet.org"
+                  },
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:project",
+                    "source_name": "Sentry"
+                  }
+                ],
+                "debug_status": "found",
+                "features": {
+                  "has_debug_info": true,
+                  "has_sources": false,
+                  "has_symbols": true,
+                  "has_unwind_info": true
+                },
+                "unwind_status": "found",
+                "type": "pe"
+              },
+              {
+                "code_id": "7ebcdfb5d9000",
+                "code_file": "C:\\Windows\\System32\\oleaut32.dll",
+                "debug_id": "53bf21ae-d26d-eb69-76ac-c4778a984d7e-1",
+                "debug_file": "oleaut32.pdb",
+                "image_addr": "0x7ffdbc190000",
+                "image_size": 888832,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "3b27c5228000",
+                "code_file": "C:\\Windows\\System32\\psapi.dll",
+                "debug_id": "86cf99f6-1e14-e678-39d2-acf4487565eb-1",
+                "debug_file": "psapi.pdb",
+                "image_addr": "0x7ffdbc270000",
+                "image_size": 32768,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "c76b52dfa7000",
+                "code_file": "C:\\Windows\\System32\\sechost.dll",
+                "debug_id": "f51af7e8-98c4-058b-9b6a-1dc852c0e2c8-1",
+                "debug_file": "sechost.pdb",
+                "image_addr": "0x7ffdbc560000",
+                "image_size": 684032,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "6607d4b6387000",
+                "code_file": "C:\\Windows\\System32\\combase.dll",
+                "debug_id": "67dfc00d-a62a-d0f0-7d85-63ed822f455a-1",
+                "debug_file": "combase.pdb",
+                "image_addr": "0x7ffdbcd70000",
+                "image_size": 3698688,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "87a81ecda9000",
+                "code_file": "C:\\Windows\\System32\\msvcrt.dll",
+                "debug_id": "11216f31-d4b6-678a-46e1-c326731deec0-1",
+                "debug_file": "msvcrt.pdb",
+                "image_addr": "0x7ffdbd3d0000",
+                "image_size": 692224,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "c23ea7bd264000",
+                "code_file": "C:\\Windows\\System32\\ntdll.dll",
+                "debug_id": "bb58288f-140c-4127-8363-537a4a251538-1",
+                "debug_file": "ntdll.pdb",
+                "arch": "x86_64",
+                "image_addr": "0x7ffdbd4c0000",
+                "image_size": 2506752,
+                "candidates": [
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:android",
+                    "source_name": "Android"
+                  },
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:ios",
+                    "source_name": "Apple"
+                  },
+                  {
+                    "download": {
+                      "features": {
+                        "has_debug_info": false,
+                        "has_sources": false,
+                        "has_symbols": true,
+                        "has_unwind_info": true
+                      },
+                      "status": "ok"
+                    },
+                    "source": "sentry:microsoft",
+                    "source_name": "Microsoft",
+                    "unwind": {
+                      "status": "ok"
+                    }
+                  },
+                  {
+                    "debug": {
+                      "status": "ok"
+                    },
+                    "download": {
+                      "features": {
+                        "has_debug_info": true,
+                        "has_sources": false,
+                        "has_symbols": true,
+                        "has_unwind_info": false
+                      },
+                      "status": "ok"
+                    },
+                    "source": "sentry:microsoft",
+                    "source_name": "Microsoft"
+                  },
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:nuget",
+                    "source_name": "NuGet.org"
+                  },
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:project",
+                    "source_name": "Sentry"
+                  }
+                ],
+                "debug_status": "found",
+                "features": {
+                  "has_debug_info": true,
+                  "has_sources": false,
+                  "has_symbols": true,
+                  "has_unwind_info": true
+                },
+                "unwind_status": "found",
+                "type": "pe"
+              }
+            ]
+          },
+          "type": "debugmeta"
+        }
+      ],
+      "dist": null,
+      "message": "",
+      "title": "`URGIHandler::SwitchText'::`2'::Local::Run",
+      "location": "crash.cpp",
+      "user": {
+        "id": null,
+        "email": null,
+        "username": null,
+        "ip_address": null,
+        "name": null,
+        "geo": {
+          "country_code": "US",
+          "region": "United States"
+        },
+        "data": null
+      },
+      "contexts": {
+        "device": {
+          "arch": "x86_64",
+          "type": "device"
+        },
+        "os": {
+          "name": "Windows",
+          "version": "10.0.26100",
+          "type": "os"
+        },
+        "trace": {
+          "trace_id": "4665011f9e174e3490db4bf846a28d12",
+          "span_id": "4665011f9e174e34",
+          "status": "unknown",
+          "type": "trace"
+        }
+      },
+      "sdk": {
+        "name": "minidump.unknown",
+        "version": "0.0.0"
+      },
+      "context": {},
+      "packages": {},
+      "type": "error",
+      "metadata": {
+        "filename": "crash.cpp",
+        "function": "`URGIHandler::SwitchText'::`2'::Local::Run",
+        "in_app_frame_mix": "system-only",
+        "synthetic": true,
+        "type": "EXCEPTION_ACCESS_VIOLATION_WRITE / 0x10",
+        "value": "Fatal Error: EXCEPTION_ACCESS_VIOLATION_WRITE / 0x10"
+      },
+      "tags": [
+        {
+          "key": "build",
+          "value": "noinline"
+        },
+        {
+          "key": "crash_in",
+          "value": "struct"
+        },
+        {
+          "key": "handled",
+          "value": "no"
+        },
+        {
+          "key": "interface_type",
+          "value": "exception"
+        },
+        {
+          "key": "level",
+          "value": "error"
+        },
+        {
+          "key": "mechanism",
+          "value": "minidump"
+        },
+        {
+          "key": "os.name",
+          "value": "Windows"
+        }
+      ],
+      "platform": "native",
+      "dateReceived": "2026-12-11T13:05:33.415601Z",
+      "errors": [],
+      "occurrence": null,
+      "_meta": {
+        "entries": {},
+        "message": null,
+        "user": null,
+        "contexts": null,
+        "sdk": null,
+        "context": null,
+        "packages": null,
+        "tags": {}
+      },
+      "crashFile": null,
+      "culprit": "",
+      "dateCreated": "2026-12-11T12:17:00Z",
+      "fingerprints": [
+        "c26da2511bb2214eae60c988bb9a7e42"
+      ],
+      "groupingConfig": {
+        "enhancements": "KLUv_SAd6QAAkwORuGFsbC1wbGF0Zm9ybXM6MjAyNi0wMS0yMJA#KLUv_SAd6QAAkwORuGFsbC1wbGF0Zm9ybXM6MjAyNi0wMS0yMJA#KLUv_SAd6QAAkwORuGFsbC1wbGF0Zm9ybXM6MjAyNi0wMS0yMJA",
+        "id": "newstyle:2026-01-20"
+      }
+    },
+    "mergedBySeer": true,
+    "seerMatchDistance": 0.008602797985076904
+  },
+  {
+    "id": "bbe3f239100eea85f1bef3ff86cbb920",
+    "latestEvent": {
+      "id": "ffc7b461cdbc44988a3273a23a1e3dd8",
+      "groupID": "7894735988",
+      "eventID": "ffc7b461cdbc44988a3273a23a1e3dd8",
+      "projectID": "4512583135264768",
+      "size": 24577,
+      "entries": [
+        {
+          "data": {
+            "values": [
+              {
+                "type": "EXCEPTION_ACCESS_VIOLATION_WRITE / 0x10",
+                "value": "Fatal Error: EXCEPTION_ACCESS_VIOLATION_WRITE / 0x10",
+                "mechanism": {
+                  "type": "minidump",
+                  "synthetic": true,
+                  "handled": false
+                },
+                "threadId": 9420,
+                "module": null,
+                "stacktrace": {
+                  "frames": [
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\ntdll.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffac681f2bb",
+                      "symbolAddr": null,
+                      "function": "RtlUserThreadStart",
+                      "rawFunction": null,
+                      "symbol": "RtlUserThreadStart",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\kernel32.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffac4f9dd36",
+                      "symbolAddr": null,
+                      "function": "BaseThreadInitThunk",
+                      "rawFunction": null,
+                      "symbol": "BaseThreadInitThunk",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": "exe_common.inl",
+                      "absPath": "F:\\1\\s\\src\\vctools\\crt\\vcstartup\\src\\startup\\exe_common.inl",
+                      "module": null,
+                      "package": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.exe",
+                      "platform": null,
+                      "instructionAddr": "0x7ff6765077ee",
+                      "symbolAddr": null,
+                      "function": "__scrt_common_main_seh",
+                      "rawFunction": "__scrt_common_main_seh()",
+                      "symbol": "__scrt_common_main_seh()",
+                      "context": [],
+                      "lineNo": 288,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": "exe_common.inl",
+                      "absPath": "F:\\1\\s\\src\\vctools\\crt\\vcstartup\\src\\startup\\exe_common.inl",
+                      "module": null,
+                      "package": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.exe",
+                      "platform": null,
+                      "instructionAddr": "0x7ff6765077ee",
+                      "symbolAddr": null,
+                      "function": "invoke_main",
+                      "rawFunction": "invoke_main()",
+                      "symbol": "invoke_main()",
+                      "context": [],
+                      "lineNo": 78,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": "crash.cpp",
+                      "absPath": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.cpp",
+                      "module": null,
+                      "package": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.exe",
+                      "platform": null,
+                      "instructionAddr": "0x7ff6765074fc",
+                      "symbolAddr": null,
+                      "function": "main",
+                      "rawFunction": "main(int, char**)",
+                      "symbol": "main(int, char**)",
+                      "context": [],
+                      "lineNo": 52,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": "crash.cpp",
+                      "absPath": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.cpp",
+                      "module": null,
+                      "package": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.exe",
+                      "platform": null,
+                      "instructionAddr": "0x7ff6765072fc",
+                      "symbolAddr": null,
+                      "function": "URGIHandler::SwitchText",
+                      "rawFunction": "URGIHandler::SwitchText(int)",
+                      "symbol": "URGIHandler::SwitchText(int)",
+                      "context": [],
+                      "lineNo": 44,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "context",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": "crash.cpp",
+                      "absPath": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.cpp",
+                      "module": null,
+                      "package": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.exe",
+                      "platform": null,
+                      "instructionAddr": "0x7ff6765072fc",
+                      "symbolAddr": null,
+                      "function": "URGIHandler::SwitchText::__l2::Local::Run",
+                      "rawFunction": "URGIHandler::SwitchText::__l2::Local::Run(int)",
+                      "symbol": "URGIHandler::SwitchText::__l2::Local::Run(int)",
+                      "context": [],
+                      "lineNo": 32,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "context",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    }
+                  ],
+                  "framesOmitted": null,
+                  "registers": {
+                    "r10": "0x7520f0fbf0",
+                    "r11": "0x7520f0fc10",
+                    "r12": "0x0",
+                    "r13": "0x0",
+                    "r14": "0x0",
+                    "r15": "0x0",
+                    "r8": "0x7",
+                    "r9": "0xa",
+                    "rax": "0x0",
+                    "rbp": "0x0",
+                    "rbx": "0x1",
+                    "rcx": "0x4",
+                    "rdi": "0x23a1c939750",
+                    "rdx": "0x1",
+                    "rip": "0x7ff6765072fc",
+                    "rsi": "0x0",
+                    "rsp": "0x7520f0fd80"
+                  },
+                  "hasSystemFrames": false
+                },
+                "rawStacktrace": null,
+                "rawValue": null,
+                "rawModule": null,
+                "rawType": null
+              }
+            ],
+            "hasSystemFrames": false,
+            "excOmitted": null
+          },
+          "type": "exception"
+        },
+        {
+          "data": {
+            "values": [
+              {
+                "id": 9420,
+                "current": false,
+                "crashed": true,
+                "name": null,
+                "state": null,
+                "heldLocks": null,
+                "stacktrace": null,
+                "rawStacktrace": null
+              },
+              {
+                "id": 8440,
+                "current": false,
+                "crashed": false,
+                "name": null,
+                "state": null,
+                "heldLocks": null,
+                "stacktrace": {
+                  "frames": [
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\ntdll.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffac681f2bb",
+                      "symbolAddr": null,
+                      "function": "RtlUserThreadStart",
+                      "rawFunction": null,
+                      "symbol": "RtlUserThreadStart",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\kernel32.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffac4f9dd36",
+                      "symbolAddr": null,
+                      "function": "BaseThreadInitThunk",
+                      "rawFunction": null,
+                      "symbol": "BaseThreadInitThunk",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\ntdll.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffac6864944",
+                      "symbolAddr": null,
+                      "function": "TppWorkerThread",
+                      "rawFunction": null,
+                      "symbol": "TppWorkerThread",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\ntdll.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffac6945f04",
+                      "symbolAddr": null,
+                      "function": "ZwWaitForWorkViaWorkerFactory",
+                      "rawFunction": null,
+                      "symbol": "ZwWaitForWorkViaWorkerFactory",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "context",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    }
+                  ],
+                  "framesOmitted": null,
+                  "registers": {
+                    "r10": "0xac",
+                    "r11": "0xac",
+                    "r12": "0x0",
+                    "r13": "0x7ffac685f840",
+                    "r14": "0x7ffac68665a0",
+                    "r15": "0x7ffac6863bd0",
+                    "r8": "0x10",
+                    "r9": "0x75212ff908",
+                    "rax": "0x1e6",
+                    "rbp": "0x0",
+                    "rbx": "0x23a1c92a410",
+                    "rcx": "0xac",
+                    "rdi": "0x23a1c929a90",
+                    "rdx": "0x23a1c92a090",
+                    "rip": "0x7ffac6945f04",
+                    "rsi": "0x1",
+                    "rsp": "0x75212ff8a8"
+                  },
+                  "hasSystemFrames": false
+                },
+                "rawStacktrace": null
+              },
+              {
+                "id": 8376,
+                "current": false,
+                "crashed": false,
+                "name": null,
+                "state": null,
+                "heldLocks": null,
+                "stacktrace": {
+                  "frames": [
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\ntdll.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffac681f2bb",
+                      "symbolAddr": null,
+                      "function": "RtlUserThreadStart",
+                      "rawFunction": null,
+                      "symbol": "RtlUserThreadStart",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\kernel32.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffac4f9dd36",
+                      "symbolAddr": null,
+                      "function": "BaseThreadInitThunk",
+                      "rawFunction": null,
+                      "symbol": "BaseThreadInitThunk",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\ntdll.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffac6864944",
+                      "symbolAddr": null,
+                      "function": "TppWorkerThread",
+                      "rawFunction": null,
+                      "symbol": "TppWorkerThread",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\ntdll.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffac6945f04",
+                      "symbolAddr": null,
+                      "function": "ZwWaitForWorkViaWorkerFactory",
+                      "rawFunction": null,
+                      "symbol": "ZwWaitForWorkViaWorkerFactory",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "context",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    }
+                  ],
+                  "framesOmitted": null,
+                  "registers": {
+                    "r10": "0xac",
+                    "r11": "0xac",
+                    "r12": "0x0",
+                    "r13": "0x7ffac685f840",
+                    "r14": "0x7ffac68665a0",
+                    "r15": "0x7ffac6863bd0",
+                    "r8": "0x10",
+                    "r9": "0x75213ffc98",
+                    "rax": "0x1e6",
+                    "rbp": "0x0",
+                    "rbx": "0x23a1c92bca0",
+                    "rcx": "0xac",
+                    "rdi": "0x23a1c929a90",
+                    "rdx": "0x23a1c92b920",
+                    "rip": "0x7ffac6945f04",
+                    "rsi": "0x1",
+                    "rsp": "0x75213ffc38"
+                  },
+                  "hasSystemFrames": false
+                },
+                "rawStacktrace": null
+              },
+              {
+                "id": 6836,
+                "current": false,
+                "crashed": false,
+                "name": null,
+                "state": null,
+                "heldLocks": null,
+                "stacktrace": {
+                  "frames": [
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\ntdll.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffac681f2bb",
+                      "symbolAddr": null,
+                      "function": "RtlUserThreadStart",
+                      "rawFunction": null,
+                      "symbol": "RtlUserThreadStart",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\kernel32.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffac4f9dd36",
+                      "symbolAddr": null,
+                      "function": "BaseThreadInitThunk",
+                      "rawFunction": null,
+                      "symbol": "BaseThreadInitThunk",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\ntdll.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffac6864944",
+                      "symbolAddr": null,
+                      "function": "TppWorkerThread",
+                      "rawFunction": null,
+                      "symbol": "TppWorkerThread",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "cfi",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    },
+                    {
+                      "filename": null,
+                      "absPath": null,
+                      "module": null,
+                      "package": "C:\\Windows\\System32\\ntdll.dll",
+                      "platform": null,
+                      "instructionAddr": "0x7ffac6945f04",
+                      "symbolAddr": null,
+                      "function": "ZwWaitForWorkViaWorkerFactory",
+                      "rawFunction": null,
+                      "symbol": "ZwWaitForWorkViaWorkerFactory",
+                      "context": [],
+                      "lineNo": null,
+                      "colNo": null,
+                      "parentIndex": null,
+                      "sampleCount": null,
+                      "inApp": false,
+                      "trust": "context",
+                      "errors": null,
+                      "lock": null,
+                      "fileRevision": null,
+                      "sourceLink": null,
+                      "vars": null,
+                      "symbolicatorStatus": "symbolicated"
+                    }
+                  ],
+                  "framesOmitted": null,
+                  "registers": {
+                    "r10": "0xac",
+                    "r11": "0xac",
+                    "r12": "0x0",
+                    "r13": "0x7ffac685f840",
+                    "r14": "0x7ffac68665a0",
+                    "r15": "0x7ffac6863bd0",
+                    "r8": "0x10",
+                    "r9": "0x75214ff808",
+                    "rax": "0x1e6",
+                    "rbp": "0x0",
+                    "rbx": "0x23a1c92cec0",
+                    "rcx": "0xac",
+                    "rdi": "0x23a1c929a90",
+                    "rdx": "0x23a1c92cb40",
+                    "rip": "0x7ffac6945f04",
+                    "rsi": "0x1",
+                    "rsp": "0x75214ff7a8"
+                  },
+                  "hasSystemFrames": false
+                },
+                "rawStacktrace": null
+              }
+            ]
+          },
+          "type": "threads"
+        },
+        {
+          "data": {
+            "images": [
+              {
+                "code_id": "6b1be9adba000",
+                "code_file": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.exe",
+                "debug_id": "403f623e-00cf-4994-b3a3-6e839ea624b2-1",
+                "debug_file": "D:\\a\\msvc-lambda-names\\msvc-lambda-names\\crash.pdb",
+                "arch": "x86_64",
+                "image_addr": "0x7ff676500000",
+                "image_size": 761856,
+                "candidates": [
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:android",
+                    "source_name": "Android"
+                  },
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:ios",
+                    "source_name": "Apple"
+                  },
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:microsoft",
+                    "source_name": "Microsoft"
+                  },
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:nuget",
+                    "source_name": "NuGet.org"
+                  },
+                  {
+                    "download": {
+                      "features": {
+                        "has_debug_info": false,
+                        "has_sources": false,
+                        "has_symbols": false,
+                        "has_unwind_info": true
+                      },
+                      "status": "ok"
+                    },
+                    "location": "sentry://project_debug_file/1294639528",
+                    "source": "sentry:project",
+                    "source_name": "Sentry",
+                    "unwind": {
+                      "status": "ok"
+                    }
+                  },
+                  {
+                    "debug": {
+                      "status": "ok"
+                    },
+                    "download": {
+                      "features": {
+                        "has_debug_info": true,
+                        "has_sources": false,
+                        "has_symbols": true,
+                        "has_unwind_info": false
+                      },
+                      "status": "ok"
+                    },
+                    "location": "sentry://project_debug_file/1294639530",
+                    "source": "sentry:project",
+                    "source_name": "Sentry"
+                  }
+                ],
+                "debug_status": "found",
+                "features": {
+                  "has_debug_info": true,
+                  "has_sources": false,
+                  "has_symbols": true,
+                  "has_unwind_info": true
+                },
+                "unwind_status": "found",
+                "type": "pe"
+              },
+              {
+                "code_id": "6a63366324c000",
+                "code_file": "C:\\Windows\\System32\\dbghelp.dll",
+                "debug_id": "dd44d39f-aa34-7e38-8971-415fe6740bfc-1",
+                "debug_file": "dbghelp.pdb",
+                "image_addr": "0x7ffaa3ef0000",
+                "image_size": 2408448,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "c2b53ef73c000",
+                "code_file": "C:\\Windows\\System32\\dbgcore.dll",
+                "debug_id": "dbf46559-64d2-d373-c1f8-a86d7864735e-1",
+                "debug_file": "dbgcore.pdb",
+                "image_addr": "0x7ffab4d10000",
+                "image_size": 245760,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "879cd5a0b000",
+                "code_file": "C:\\Windows\\System32\\version.dll",
+                "debug_id": "440dd63b-e2b0-21f8-0fd0-c78ef0aecef2-1",
+                "debug_file": "version.pdb",
+                "image_addr": "0x7ffab8cc0000",
+                "image_size": 45056,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "b6aa6d219e000",
+                "code_file": "C:\\Windows\\System32\\apphelp.dll",
+                "debug_id": "799f5824-23ca-881b-fe2b-76b6f8846e48-1",
+                "debug_file": "apphelp.pdb",
+                "image_addr": "0x7ffac0180000",
+                "image_size": 647168,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "2c17f02f14b000",
+                "code_file": "C:\\Windows\\System32\\ucrtbase.dll",
+                "debug_id": "21a706b1-a9be-40e0-444c-2968801f0486-1",
+                "debug_file": "ucrtbase.pdb",
+                "image_addr": "0x7ffac38e0000",
+                "image_size": 1355776,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "ea72bec63ec000",
+                "code_file": "C:\\Windows\\System32\\KERNELBASE.dll",
+                "debug_id": "07d8ea33-cf0e-3f70-92b1-232d0388ab16-1",
+                "debug_file": "kernelbase.pdb",
+                "image_addr": "0x7ffac3a30000",
+                "image_size": 4112384,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "cc3f00e0a3000",
+                "code_file": "C:\\Windows\\System32\\msvcp_win.dll",
+                "debug_id": "c4df373c-9155-2215-cb75-31705ec65fc4-1",
+                "debug_file": "msvcp_win.pdb",
+                "image_addr": "0x7ffac3e60000",
+                "image_size": 667648,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "54873383ac000",
+                "code_file": "C:\\Windows\\System32\\bcryptPrimitives.dll",
+                "debug_id": "c4ad2e2a-01a2-edde-4b3a-18770e8a920e-1",
+                "debug_file": "bcryptprimitives.pdb",
+                "image_addr": "0x7ffac4280000",
+                "image_size": 704512,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "87a81ecda9000",
+                "code_file": "C:\\Windows\\System32\\msvcrt.dll",
+                "debug_id": "11216f31-d4b6-678a-46e1-c326731deec0-1",
+                "debug_file": "msvcrt.pdb",
+                "image_addr": "0x7ffac4560000",
+                "image_size": 692224,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "6607d4b6387000",
+                "code_file": "C:\\Windows\\System32\\combase.dll",
+                "debug_id": "67dfc00d-a62a-d0f0-7d85-63ed822f455a-1",
+                "debug_file": "combase.pdb",
+                "image_addr": "0x7ffac4640000",
+                "image_size": 3698688,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "c76b52dfa7000",
+                "code_file": "C:\\Windows\\System32\\sechost.dll",
+                "debug_id": "f51af7e8-98c4-058b-9b6a-1dc852c0e2c8-1",
+                "debug_file": "sechost.pdb",
+                "image_addr": "0x7ffac4d40000",
+                "image_size": 684032,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "3b27c5228000",
+                "code_file": "C:\\Windows\\System32\\psapi.dll",
+                "debug_id": "86cf99f6-1e14-e678-39d2-acf4487565eb-1",
+                "debug_file": "psapi.pdb",
+                "image_addr": "0x7ffac4f60000",
+                "image_size": 32768,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "a5b9483ac9000",
+                "code_file": "C:\\Windows\\System32\\kernel32.dll",
+                "debug_id": "648714cf-820e-810c-154e-4249e8d4cc94-1",
+                "debug_file": "kernel32.pdb",
+                "arch": "x86_64",
+                "image_addr": "0x7ffac4f70000",
+                "image_size": 823296,
+                "candidates": [
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:android",
+                    "source_name": "Android"
+                  },
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:ios",
+                    "source_name": "Apple"
+                  },
+                  {
+                    "download": {
+                      "features": {
+                        "has_debug_info": false,
+                        "has_sources": false,
+                        "has_symbols": true,
+                        "has_unwind_info": true
+                      },
+                      "status": "ok"
+                    },
+                    "source": "sentry:microsoft",
+                    "source_name": "Microsoft",
+                    "unwind": {
+                      "status": "ok"
+                    }
+                  },
+                  {
+                    "debug": {
+                      "status": "ok"
+                    },
+                    "download": {
+                      "features": {
+                        "has_debug_info": true,
+                        "has_sources": false,
+                        "has_symbols": true,
+                        "has_unwind_info": false
+                      },
+                      "status": "ok"
+                    },
+                    "source": "sentry:microsoft",
+                    "source_name": "Microsoft"
+                  },
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:nuget",
+                    "source_name": "NuGet.org"
+                  },
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:project",
+                    "source_name": "Sentry"
+                  }
+                ],
+                "debug_status": "found",
+                "features": {
+                  "has_debug_info": true,
+                  "has_sources": false,
+                  "has_symbols": true,
+                  "has_unwind_info": true
+                },
+                "unwind_status": "found",
+                "type": "pe"
+              },
+              {
+                "code_id": "7ebcdfb5d9000",
+                "code_file": "C:\\Windows\\System32\\oleaut32.dll",
+                "debug_id": "53bf21ae-d26d-eb69-76ac-c4778a984d7e-1",
+                "debug_file": "oleaut32.pdb",
+                "image_addr": "0x7ffac5560000",
+                "image_size": 888832,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "853d378ab5000",
+                "code_file": "C:\\Windows\\System32\\advapi32.dll",
+                "debug_id": "55f752d1-5403-8a08-2a01-782444b13dc1-1",
+                "debug_file": "advapi32.pdb",
+                "image_addr": "0x7ffac5b40000",
+                "image_size": 741376,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "2cb37f66118000",
+                "code_file": "C:\\Windows\\System32\\rpcrt4.dll",
+                "debug_id": "9f1196c0-694a-7451-11c3-ab4f1d21b8b7-1",
+                "debug_file": "rpcrt4.pdb",
+                "image_addr": "0x7ffac5d40000",
+                "image_size": 1146880,
+                "debug_status": "unused",
+                "features": {
+                  "has_debug_info": false,
+                  "has_sources": false,
+                  "has_symbols": false,
+                  "has_unwind_info": false
+                },
+                "unwind_status": "unused",
+                "type": "pe"
+              },
+              {
+                "code_id": "c23ea7bd264000",
+                "code_file": "C:\\Windows\\System32\\ntdll.dll",
+                "debug_id": "bb58288f-140c-4127-8363-537a4a251538-1",
+                "debug_file": "ntdll.pdb",
+                "arch": "x86_64",
+                "image_addr": "0x7ffac67e0000",
+                "image_size": 2506752,
+                "candidates": [
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:android",
+                    "source_name": "Android"
+                  },
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:ios",
+                    "source_name": "Apple"
+                  },
+                  {
+                    "download": {
+                      "features": {
+                        "has_debug_info": false,
+                        "has_sources": false,
+                        "has_symbols": true,
+                        "has_unwind_info": true
+                      },
+                      "status": "ok"
+                    },
+                    "source": "sentry:microsoft",
+                    "source_name": "Microsoft",
+                    "unwind": {
+                      "status": "ok"
+                    }
+                  },
+                  {
+                    "debug": {
+                      "status": "ok"
+                    },
+                    "download": {
+                      "features": {
+                        "has_debug_info": true,
+                        "has_sources": false,
+                        "has_symbols": true,
+                        "has_unwind_info": false
+                      },
+                      "status": "ok"
+                    },
+                    "source": "sentry:microsoft",
+                    "source_name": "Microsoft"
+                  },
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:nuget",
+                    "source_name": "NuGet.org"
+                  },
+                  {
+                    "download": {
+                      "status": "notfound"
+                    },
+                    "source": "sentry:project",
+                    "source_name": "Sentry"
+                  }
+                ],
+                "debug_status": "found",
+                "features": {
+                  "has_debug_info": true,
+                  "has_sources": false,
+                  "has_symbols": true,
+                  "has_unwind_info": true
+                },
+                "unwind_status": "found",
+                "type": "pe"
+              }
+            ]
+          },
+          "type": "debugmeta"
+        }
+      ],
+      "dist": null,
+      "message": "",
+      "title": "URGIHandler::SwitchText::__l2::Local::Run",
+      "location": "crash.cpp",
+      "user": {
+        "id": null,
+        "email": null,
+        "username": null,
+        "ip_address": null,
+        "name": null,
+        "geo": {
+          "country_code": "US",
+          "region": "United States"
+        },
+        "data": null
+      },
+      "contexts": {
+        "device": {
+          "arch": "x86_64",
+          "type": "device"
+        },
+        "os": {
+          "name": "Windows",
+          "version": "10.0.26100",
+          "type": "os"
+        },
+        "trace": {
+          "trace_id": "ffc7b461cdbc44988a3273a23a1e3dd8",
+          "span_id": "ffc7b461cdbc4498",
+          "status": "unknown",
+          "type": "trace"
+        }
+      },
+      "sdk": {
+        "name": "minidump.unknown",
+        "version": "0.0.0"
+      },
+      "context": {},
+      "packages": {},
+      "type": "error",
+      "metadata": {
+        "filename": "crash.cpp",
+        "function": "URGIHandler::SwitchText::__l2::Local::Run",
+        "in_app_frame_mix": "system-only",
+        "synthetic": true,
+        "type": "EXCEPTION_ACCESS_VIOLATION_WRITE / 0x10",
+        "value": "Fatal Error: EXCEPTION_ACCESS_VIOLATION_WRITE / 0x10"
+      },
+      "tags": [
+        {
+          "key": "build",
+          "value": "inline"
+        },
+        {
+          "key": "crash_in",
+          "value": "struct"
+        },
+        {
+          "key": "handled",
+          "value": "no"
+        },
+        {
+          "key": "interface_type",
+          "value": "exception"
+        },
+        {
+          "key": "level",
+          "value": "error"
+        },
+        {
+          "key": "mechanism",
+          "value": "minidump"
+        },
+        {
+          "key": "os.name",
+          "value": "Windows"
+        }
+      ],
+      "platform": "native",
+      "dateReceived": "2026-12-11T13:04:32.538674Z",
+      "errors": [],
+      "occurrence": null,
+      "_meta": {
+        "entries": {},
+        "message": null,
+        "user": null,
+        "contexts": null,
+        "sdk": null,
+        "context": null,
+        "packages": null,
+        "tags": {}
+      },
+      "crashFile": null,
+      "culprit": "",
+      "dateCreated": "2026-12-11T12:16:45Z",
+      "fingerprints": [
+        "bbe3f239100eea85f1bef3ff86cbb920"
+      ],
+      "groupingConfig": {
+        "enhancements": "KLUv_SAd6QAAkwORuGFsbC1wbGF0Zm9ybXM6MjAyNi0wMS0yMJA#KLUv_SAd6QAAkwORuGFsbC1wbGF0Zm9ybXM6MjAyNi0wMS0yMJA#KLUv_SAd6QAAkwORuGFsbC1wbGF0Zm9ybXM6MjAyNi0wMS0yMJA",
+        "id": "newstyle:2026-01-20"
+      }
+    },
+    "mergedBySeer": false,
+    "seerMatchDistance": null
+  }
+]

@@ -1,0 +1,55 @@
+Test 4: real sentry.io, end to end
+==================================
+
+Date: 2026-12-11
+Project: a new, empty sentry.io project with the platform "native".
+Grouping config reported by Sentry: newstyle:2026-01-20
+
+Steps:
+1. Uploaded crash.pdb and crash.exe from both builds with `sentry debug-files upload`.
+   Sentry processed all 4 files.
+2. Sent the 4 minidumps to the project's minidump endpoint. Each event had the tags
+   build=noinline|inline and crash_in=struct|lambda.
+3. Read each event, its grouping info, and the hashes of each issue through the Sentry API.
+
+Events (event id, issue id, title Sentry gave the event):
+
+  noinline struct  211a1fe991a546d7ab6bc0861e1f2a50  issue 7894722068  `URGIHandler::SwitchText'::`2'::Local::Run
+  inline   struct  59a81c569cc04efe9332811bc404fab2  issue 7894722068  URGIHandler::SwitchText::__l2::Local::Run
+  noinline lambda  4c9d36eacab545938206803557fcdc69  issue 7894722060  <lambda>::operator()<T>
+  inline   lambda  a1790902b5e645fcac4e767fa40822a8  issue 7894722060  URGIHandler::SwitchText::__l2::<lambda>::operator()
+
+Result: 4 events, 2 issues. The inline and noinline crashes ended up in the same issue in both cases.
+The reasons are different for the struct and the lambda.
+
+Struct
+------
+Grouping hash, noinline: c26da2511bb2214eae60c988bb9a7e42
+Grouping hash, inline:   bbe3f239100eea85f1bef3ff86cbb920
+
+The hashes are different, because the function names are different:
+  noinline: `URGIHandler::SwitchText'::`2'::Local::Run   contributes to the hash
+  inline:   URGIHandler::SwitchText::__l2::Local::Run    contributes to the hash
+
+Issue 7894722068 has both hashes. Sentry's API returns this for them:
+  c26da2511bb2214eae60c988bb9a7e42  mergedBySeer=false
+  bbe3f239100eea85f1bef3ff86cbb920  mergedBySeer=true  seerMatchDistance=0.0086
+
+So the normal grouping put the two crashes apart. Seer, Sentry's similarity matching, then
+attached the inline crash to the existing issue.
+
+Lambda
+------
+Grouping hash, noinline: 9c7f3623830cf9b5b83a595f6a606f40
+Grouping hash, inline:   9c7f3623830cf9b5b83a595f6a606f40
+
+The hashes are the same. Sentry ignores the lambda frame in both events:
+  "ignored by built-in stacktrace rule (category:indirection -group)"
+The remaining frames (URGIHandler::SwitchText, main, ...) are the same, so the hash is the same.
+Seer was not involved: mergedBySeer=false.
+
+Raw data: results/raw/sentry-io/
+  sent-events.txt                 event ids returned when the minidumps were sent
+  event-*.json                    full events from the Sentry API
+  grouping-info-*.json            grouping info for each event
+  issue-*.json, issue-*-hashes.json  issue details and the hashes of each issue

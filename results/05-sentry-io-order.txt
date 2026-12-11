@@ -1,0 +1,22 @@
+Test 5: real sentry.io, struct crashes sent in reverse order
+============================================================
+
+Date: 2026-12-11
+Project: a second new, empty sentry.io project with the platform "native".
+Same PDB, exe and minidump files as test 4.
+
+Order in test 4: not inlined first, inlined second.
+Order in test 5: inlined first, then not inlined 60 seconds later.
+
+Events:
+  inline   struct  ffc7b461cdbc44988a3273a23a1e3dd8  issue 7894735988
+  noinline struct  4665011f9e174e3490db4bf846a28d12  issue 7894735988
+
+Hashes of issue 7894735988:
+  bbe3f239100eea85f1bef3ff86cbb920  (inline)    mergedBySeer=false
+  c26da2511bb2214eae60c988bb9a7e42  (noinline)  mergedBySeer=true  seerMatchDistance=0.0086
+
+Result: same as test 4. The two hashes are the same as in test 4, the crashes end up in one
+issue, and Seer made the merge with the same distance, 0.0086. The order does not change it.
+
+Raw data: results/raw/sentry-io-order/

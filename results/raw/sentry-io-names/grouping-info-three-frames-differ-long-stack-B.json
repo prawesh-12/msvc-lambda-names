@@ -1,0 +1,1815 @@
+{
+ "grouping_config": "newstyle:2026-01-20",
+ "variants": {
+  "app_exception_stacktrace": {
+   "type": "component",
+   "key": "app_exception_stacktrace",
+   "description": "exception stacktrace \u2014 in-app frames",
+   "hash": "93ca38a6ed1a8831d5535745eff89319",
+   "hint": null,
+   "contributes": true,
+   "component": {
+    "id": "app",
+    "name": "in-app",
+    "contributes": true,
+    "hint": null,
+    "values": [
+     {
+      "id": "exception",
+      "name": "exception",
+      "contributes": true,
+      "hint": null,
+      "values": [
+       {
+        "id": "type",
+        "name": null,
+        "contributes": false,
+        "hint": "ignored because exception is synthetic",
+        "values": [
+         "EXCEPTION_ACCESS_VIOLATION_WRITE"
+        ]
+       },
+       {
+        "id": "value",
+        "name": null,
+        "contributes": false,
+        "hint": "ignored because stacktrace takes precedence",
+        "values": [
+         "Fatal Error: EXCEPTION_ACCESS_VIOLATION_WRITE"
+        ]
+       },
+       {
+        "id": "stacktrace",
+        "name": "stacktrace",
+        "contributes": true,
+        "hint": null,
+        "values": [
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "chatpanel.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UChatPanel::Refresh::__l2::FRowBuilder::Measure"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "chatpanel.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UChatPanel::Refresh::__l2::FRowBuilder::AddLine"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "chatpanel.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UChatPanel::Refresh::__l2::FRowBuilder::Build"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "chatpanel.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UChatPanel::Refresh"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "chatwidget.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UChatWidget::UpdateText"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "chatwidget.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UChatWidget::NativeTick"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "userwidget.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UUserWidget::NativeTick"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "actor.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "AActor::TickActor"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "actor.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "FActorTickFunction::ExecuteTick"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "ticktaskmanager.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "FTickFunctionTask::DoTask"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "taskprivate.h"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UE::Tasks::Private::FTaskBase::TryExecuteTask"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "taskgraph.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "FTaskGraphCompatibilityImplementation::WaitUntilTasksComplete"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "ticktaskmanager.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "FTickTaskSequencer::ReleaseTickGroup"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "ticktaskmanager.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "FTickTaskManager::RunTickGroup"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "leveltick.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UWorld::RunTickGroup"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "leveltick.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UWorld::Tick"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "gameengine.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UGameEngine::Tick"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "launchengineloop.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "FEngineLoop::Tick"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "launch.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "EngineTick"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "launch.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "GuardedMain"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "launchwindows.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "GuardedMainWrapper"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "launchwindows.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "LaunchWindowsStartup"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "launchwindows.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "WinMain"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "exe_common.inl"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "__scrt_common_main_seh"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": false,
+          "hint": "marked out of app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "BaseThreadInitThunk"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": false,
+          "hint": "marked out of app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "RtlUserThreadStart"
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "hashMismatch": false
+  },
+  "system_exception_stacktrace": {
+   "type": "component",
+   "key": "system_exception_stacktrace",
+   "description": "exception stacktrace \u2014 all frames",
+   "hash": null,
+   "hint": "ignored because app exception takes precedence",
+   "contributes": false,
+   "component": {
+    "id": "system",
+    "name": null,
+    "contributes": false,
+    "hint": "ignored because app exception takes precedence",
+    "values": [
+     {
+      "id": "exception",
+      "name": "exception",
+      "contributes": false,
+      "hint": "ignored because hash matches app variant",
+      "values": [
+       {
+        "id": "type",
+        "name": null,
+        "contributes": false,
+        "hint": "ignored because exception is synthetic",
+        "values": [
+         "EXCEPTION_ACCESS_VIOLATION_WRITE"
+        ]
+       },
+       {
+        "id": "value",
+        "name": null,
+        "contributes": false,
+        "hint": "ignored because stacktrace takes precedence",
+        "values": [
+         "Fatal Error: EXCEPTION_ACCESS_VIOLATION_WRITE"
+        ]
+       },
+       {
+        "id": "stacktrace",
+        "name": "stacktrace",
+        "contributes": true,
+        "hint": null,
+        "values": [
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "chatpanel.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UChatPanel::Refresh::__l2::FRowBuilder::Measure"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "chatpanel.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UChatPanel::Refresh::__l2::FRowBuilder::AddLine"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "chatpanel.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UChatPanel::Refresh::__l2::FRowBuilder::Build"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "chatpanel.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UChatPanel::Refresh"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "chatwidget.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UChatWidget::UpdateText"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "chatwidget.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UChatWidget::NativeTick"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "userwidget.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UUserWidget::NativeTick"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "actor.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "AActor::TickActor"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "actor.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "FActorTickFunction::ExecuteTick"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "ticktaskmanager.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "FTickFunctionTask::DoTask"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "taskprivate.h"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UE::Tasks::Private::FTaskBase::TryExecuteTask"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "taskgraph.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "FTaskGraphCompatibilityImplementation::WaitUntilTasksComplete"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "ticktaskmanager.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "FTickTaskSequencer::ReleaseTickGroup"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "ticktaskmanager.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "FTickTaskManager::RunTickGroup"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "leveltick.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UWorld::RunTickGroup"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "leveltick.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UWorld::Tick"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "gameengine.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "UGameEngine::Tick"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "launchengineloop.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "FEngineLoop::Tick"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "launch.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "EngineTick"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "launch.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "GuardedMain"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "launchwindows.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "GuardedMainWrapper"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "launchwindows.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "LaunchWindowsStartup"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "launchwindows.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "WinMain"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "exe_common.inl"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "__scrt_common_main_seh"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": false,
+          "hint": "ignored by built-in stacktrace rule (category:threadbase -group v-group)",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "BaseThreadInitThunk"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": false,
+          "hint": "ignored by built-in stacktrace rule (category:threadbase -group v-group)",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "RtlUserThreadStart"
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "hashMismatch": false
+  }
+ }
+}

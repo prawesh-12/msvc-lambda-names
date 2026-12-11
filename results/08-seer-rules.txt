@@ -1,0 +1,34 @@
+When Seer can merge two issues: rules from Sentry's code
+=======================================================
+
+Source: getsentry/sentry at commit 6ed2ec86f6ade748ad5efa07bdda98d962c0b191
+Read from:
+  src/sentry/grouping/ingest/seer.py        should_call_seer_for_grouping()
+  src/sentry/seer/similarity/utils.py       stacktrace_exceeds_limits(), MAX_FRAME_COUNT
+  src/sentry/conf/server.py                 SEER_MAX_GROUPING_DISTANCE
+  src/sentry/options/defaults.py            default limits
+
+Seer only runs when an event gets a grouping hash that Sentry has not seen before.
+It then looks for an existing issue with a similar stack trace.
+
+Sentry does not call Seer if any of these is true:
+  1. The event has no stack trace, or its platform is "other".
+  2. The project does not use Seer similarity. This depends on the option
+     "similarity.seer_grouping.all_projects" (default False) or the project option
+     "sentry:similarity_backfill_completed".
+  3. The event has a custom fingerprint (not a hybrid one).
+  4. A kill switch is on, or the Seer circuit breaker is open.
+  5. The stack trace string is empty.
+  6. The stack trace is longer than "seer.similarity.max_token_count" tokens (default 7000).
+  7. A rate limit is hit: default 20 calls per second for all of Sentry, 5 per second per project.
+
+When Seer runs:
+  - It uses at most 30 contributing frames (MAX_FRAME_COUNT = 30).
+  - It accepts a match only if the distance is 0.01 or less (SEER_MAX_GROUPING_DISTANCE = 0.01).
+
+What this means for the test results:
+  - Seer distances measured in tests 4, 5 and 6 were 0.0012, 0.0064, 0.0086 and 0.0098.
+    All are below 0.01. The long Unreal-like struct stack was the closest, at 0.0098.
+  - Any of the 7 skip reasons above, or a distance above 0.01, leaves the two names in two issues.
+  - The numbers above are defaults in the code. sentry.io can change them at runtime, so the
+    values on sentry.io may differ.

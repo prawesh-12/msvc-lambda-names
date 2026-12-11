@@ -1,0 +1,429 @@
+{
+ "grouping_config": "newstyle:2026-01-20",
+ "variants": {
+  "app_exception_stacktrace": {
+   "type": "component",
+   "key": "app_exception_stacktrace",
+   "description": "exception stacktrace \u2014 in-app frames",
+   "hash": "17a5c9ba0d37de17b4a5bd732a5db2b0",
+   "hint": null,
+   "contributes": true,
+   "component": {
+    "id": "app",
+    "name": "in-app",
+    "contributes": true,
+    "hint": null,
+    "values": [
+     {
+      "id": "exception",
+      "name": "exception",
+      "contributes": true,
+      "hint": null,
+      "values": [
+       {
+        "id": "type",
+        "name": null,
+        "contributes": false,
+        "hint": "ignored because exception is synthetic",
+        "values": [
+         "EXCEPTION_ACCESS_VIOLATION_WRITE"
+        ]
+       },
+       {
+        "id": "value",
+        "name": null,
+        "contributes": false,
+        "hint": "ignored because stacktrace takes precedence",
+        "values": [
+         "Fatal Error: EXCEPTION_ACCESS_VIOLATION_WRITE"
+        ]
+       },
+       {
+        "id": "stacktrace",
+        "name": "stacktrace",
+        "contributes": true,
+        "hint": null,
+        "values": [
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": false,
+          "hint": "marked in-app by the client but ignored by built-in stacktrace rule (category:indirection -group)",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "rgifriendsscrollingtexthandler.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "URGIFriendsScrollingTextHandler::SwitchText::__l8::<T>::operator()"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "rgifriendsscrollingtexthandler.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "URGIFriendsScrollingTextHandler::SwitchText"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": "marked in-app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "main.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "main"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": false,
+          "hint": "marked out of app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "BaseThreadInitThunk"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": false,
+          "hint": "marked out of app by the client",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "RtlUserThreadStart"
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "hashMismatch": false
+  },
+  "system_exception_stacktrace": {
+   "type": "component",
+   "key": "system_exception_stacktrace",
+   "description": "exception stacktrace \u2014 all frames",
+   "hash": null,
+   "hint": "ignored because app exception takes precedence",
+   "contributes": false,
+   "component": {
+    "id": "system",
+    "name": null,
+    "contributes": false,
+    "hint": "ignored because app exception takes precedence",
+    "values": [
+     {
+      "id": "exception",
+      "name": "exception",
+      "contributes": false,
+      "hint": "ignored because hash matches app variant",
+      "values": [
+       {
+        "id": "type",
+        "name": null,
+        "contributes": false,
+        "hint": "ignored because exception is synthetic",
+        "values": [
+         "EXCEPTION_ACCESS_VIOLATION_WRITE"
+        ]
+       },
+       {
+        "id": "value",
+        "name": null,
+        "contributes": false,
+        "hint": "ignored because stacktrace takes precedence",
+        "values": [
+         "Fatal Error: EXCEPTION_ACCESS_VIOLATION_WRITE"
+        ]
+       },
+       {
+        "id": "stacktrace",
+        "name": "stacktrace",
+        "contributes": true,
+        "hint": null,
+        "values": [
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": false,
+          "hint": "ignored by built-in stacktrace rule (category:indirection -group)",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "rgifriendsscrollingtexthandler.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "URGIFriendsScrollingTextHandler::SwitchText::__l8::<T>::operator()"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "rgifriendsscrollingtexthandler.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "URGIFriendsScrollingTextHandler::SwitchText"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": true,
+          "hint": null,
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "main.cpp"
+            ]
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "main"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": false,
+          "hint": "ignored by built-in stacktrace rule (category:threadbase -group v-group)",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "BaseThreadInitThunk"
+            ]
+           }
+          ]
+         },
+         {
+          "id": "frame",
+          "name": null,
+          "contributes": false,
+          "hint": "ignored by built-in stacktrace rule (category:threadbase -group v-group)",
+          "values": [
+           {
+            "id": "module",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "filename",
+            "name": null,
+            "contributes": false,
+            "hint": null,
+            "values": []
+           },
+           {
+            "id": "function",
+            "name": null,
+            "contributes": true,
+            "hint": null,
+            "values": [
+             "RtlUserThreadStart"
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "hashMismatch": false
+  }
+ }
+}

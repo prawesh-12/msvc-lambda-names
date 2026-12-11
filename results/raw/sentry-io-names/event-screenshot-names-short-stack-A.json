@@ -1,0 +1,256 @@
+{
+ "id": "91a90a9af4b64a8b8b4847567798bb69",
+ "groupID": "7894739361",
+ "eventID": "91a90a9af4b64a8b8b4847567798bb69",
+ "projectID": "4512583135461376",
+ "size": 4742,
+ "entries": [
+  {
+   "data": {
+    "values": [
+     {
+      "type": "EXCEPTION_ACCESS_VIOLATION_WRITE",
+      "value": "Fatal Error: EXCEPTION_ACCESS_VIOLATION_WRITE",
+      "mechanism": {
+       "type": "minidump",
+       "synthetic": true,
+       "handled": false
+      },
+      "threadId": null,
+      "module": null,
+      "stacktrace": {
+       "frames": [
+        {
+         "filename": null,
+         "absPath": null,
+         "module": null,
+         "package": "ntdll.dll",
+         "platform": null,
+         "instructionAddr": null,
+         "symbolAddr": null,
+         "function": "RtlUserThreadStart",
+         "rawFunction": null,
+         "symbol": null,
+         "context": [],
+         "lineNo": null,
+         "colNo": null,
+         "parentIndex": null,
+         "sampleCount": null,
+         "inApp": false,
+         "trust": null,
+         "errors": null,
+         "lock": null,
+         "fileRevision": null,
+         "sourceLink": null,
+         "vars": null
+        },
+        {
+         "filename": null,
+         "absPath": null,
+         "module": null,
+         "package": "kernel32.dll",
+         "platform": null,
+         "instructionAddr": null,
+         "symbolAddr": null,
+         "function": "BaseThreadInitThunk",
+         "rawFunction": null,
+         "symbol": null,
+         "context": [],
+         "lineNo": null,
+         "colNo": null,
+         "parentIndex": null,
+         "sampleCount": null,
+         "inApp": false,
+         "trust": null,
+         "errors": null,
+         "lock": null,
+         "fileRevision": null,
+         "sourceLink": null,
+         "vars": null
+        },
+        {
+         "filename": "main.cpp",
+         "absPath": "main.cpp",
+         "module": null,
+         "package": "Game.exe",
+         "platform": null,
+         "instructionAddr": null,
+         "symbolAddr": null,
+         "function": "main",
+         "rawFunction": null,
+         "symbol": null,
+         "context": [],
+         "lineNo": 10,
+         "colNo": null,
+         "parentIndex": null,
+         "sampleCount": null,
+         "inApp": true,
+         "trust": null,
+         "errors": null,
+         "lock": null,
+         "fileRevision": null,
+         "sourceLink": null,
+         "vars": null
+        },
+        {
+         "filename": "RGIFriendsScrollingTextHandler.cpp",
+         "absPath": "RGIFriendsScrollingTextHandler.cpp",
+         "module": null,
+         "package": "Game.exe",
+         "platform": null,
+         "instructionAddr": null,
+         "symbolAddr": null,
+         "function": "URGIFriendsScrollingTextHandler::SwitchText",
+         "rawFunction": null,
+         "symbol": null,
+         "context": [],
+         "lineNo": 52,
+         "colNo": null,
+         "parentIndex": null,
+         "sampleCount": null,
+         "inApp": true,
+         "trust": null,
+         "errors": null,
+         "lock": null,
+         "fileRevision": null,
+         "sourceLink": null,
+         "vars": null
+        },
+        {
+         "filename": "RGIFriendsScrollingTextHandler.cpp",
+         "absPath": "RGIFriendsScrollingTextHandler.cpp",
+         "module": null,
+         "package": "Game.exe",
+         "platform": null,
+         "instructionAddr": null,
+         "symbolAddr": null,
+         "function": "URGIFriendsScrollingTextHandler::SwitchText::__l8::<T>::operator()",
+         "rawFunction": null,
+         "symbol": null,
+         "context": [],
+         "lineNo": 47,
+         "colNo": null,
+         "parentIndex": null,
+         "sampleCount": null,
+         "inApp": true,
+         "trust": null,
+         "errors": null,
+         "lock": null,
+         "fileRevision": null,
+         "sourceLink": null,
+         "vars": null
+        }
+       ],
+       "framesOmitted": null,
+       "registers": null,
+       "hasSystemFrames": true
+      },
+      "rawStacktrace": null,
+      "rawValue": null,
+      "rawModule": null,
+      "rawType": null
+     }
+    ],
+    "hasSystemFrames": true,
+    "excOmitted": null
+   },
+   "type": "exception"
+  }
+ ],
+ "dist": null,
+ "message": "",
+ "title": "URGIFriendsScrollingTextHandler::SwitchText::__l8::<T>::operator()",
+ "location": "RGIFriendsScrollingTextHandler.cpp",
+ "user": {
+  "id": null,
+  "email": null,
+  "username": null,
+  "ip_address": null,
+  "name": null,
+  "geo": {
+   "country_code": "IN",
+   "city": "Ahmedabad",
+   "region": "India"
+  },
+  "data": null
+ },
+ "contexts": {
+  "trace": {
+   "trace_id": "91a90a9af4b64a8b8b4847567798bb69",
+   "span_id": "91a90a9af4b64a8b",
+   "status": "unknown",
+   "type": "trace"
+  }
+ },
+ "sdk": {
+  "name": "msvc-lambda-names-test",
+  "version": "1.0"
+ },
+ "context": {},
+ "packages": {},
+ "type": "error",
+ "metadata": {
+  "filename": "RGIFriendsScrollingTextHandler.cpp",
+  "function": "URGIFriendsScrollingTextHandler::SwitchText::__l8::<T>::operator()",
+  "in_app_frame_mix": "mixed",
+  "synthetic": true,
+  "type": "EXCEPTION_ACCESS_VIOLATION_WRITE",
+  "value": "Fatal Error: EXCEPTION_ACCESS_VIOLATION_WRITE"
+ },
+ "tags": [
+  {
+   "key": "case",
+   "value": "screenshot-names-short-stack"
+  },
+  {
+   "key": "handled",
+   "value": "no"
+  },
+  {
+   "key": "interface_type",
+   "value": "exception"
+  },
+  {
+   "key": "level",
+   "value": "fatal"
+  },
+  {
+   "key": "mechanism",
+   "value": "minidump"
+  },
+  {
+   "key": "variant",
+   "value": "A"
+  }
+ ],
+ "platform": "native",
+ "dateReceived": "2026-12-11T13:06:53.673460Z",
+ "errors": [],
+ "occurrence": null,
+ "_meta": {
+  "entries": {},
+  "message": null,
+  "user": null,
+  "contexts": null,
+  "sdk": null,
+  "context": null,
+  "packages": null,
+  "tags": {}
+ },
+ "crashFile": null,
+ "culprit": "",
+ "dateCreated": "2026-12-11T13:06:53.565000Z",
+ "fingerprints": [
+  "17a5c9ba0d37de17b4a5bd732a5db2b0"
+ ],
+ "groupingConfig": {
+  "enhancements": "KLUv_SAd6QAAkwORuGFsbC1wbGF0Zm9ybXM6MjAyNi0wMS0yMJA#KLUv_SAd6QAAkwORuGFsbC1wbGF0Zm9ybXM6MjAyNi0wMS0yMJA#KLUv_SAd6QAAkwORuGFsbC1wbGF0Zm9ybXM6MjAyNi0wMS0yMJA",
+  "id": "newstyle:2026-01-20"
+ },
+ "release": null,
+ "userReport": null,
+ "sdkUpdates": [],
+ "resolvedWith": [],
+ "nextEventID": "9b2985fefec148b8b2ef1520c5be4483",
+ "previousEventID": null
+}

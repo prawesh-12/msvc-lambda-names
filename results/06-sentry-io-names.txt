@@ -1,0 +1,55 @@
+Test 6: real sentry.io, the exact names from the issue and longer stacks
+========================================================================
+
+Date: 2026-12-11
+Project: a third new, empty sentry.io project with the platform "native".
+Script: scripts/send_name_events.py
+
+These events already contain function names, so Sentry does not symbolicate them.
+Each case sends event A, waits 60 seconds, then sends event B. A and B differ only in the
+function names listed. Game frames are marked in-app, like game code in an Unreal project.
+The long stacks have 23 to 26 frames and look like an Unreal widget tick.
+
+Case: screenshot-names-short-stack
+  A top frame: URGIFriendsScrollingTextHandler::SwitchText::__l8::<T>::operator()
+  B top frame: `URGIFriendsScrollingTextHandler::SwitchText'::`8'::<T>::operator()
+  A: event 91a90a9af4b64a8b8b4847567798bb69  issue 7894739361  hash 17a5c9ba0d37de17b4a5bd732a5db2b0
+  B: event 9b2985fefec148b8b2ef1520c5be4483  issue 7894739361  hash 17a5c9ba0d37de17b4a5bd732a5db2b0
+  issue 7894739361 hash 17a5c9ba0d37de17b4a5bd732a5db2b0  mergedBySeer=False
+  Same issue: yes
+  Same hash. Sentry ignores frames ending in operator() for grouping, with the built-in rule
+  "category:indirection -group". So the names from the screenshot do not count, and Seer is not
+  needed. Note: the screenshot cuts the names off after "operator()", so this uses the names as
+  far as the screenshot shows them.
+
+Case: backtick-only-long-stack
+  A top frame: `FBacktickHelper::Run
+  B top frame: FBacktickHelper::Run
+  A: event 672d653265164d19ad41bb524276f566  issue 7894741143  hash 246562faf0c08cf9b3fb4c03003df5e2
+  B: event 90a5a71b99e04f41ae227eac5f81ab56  issue 7894741143  hash 12ee7e414f1b4f4386e0bcabcfa0fa22
+  issue 7894741143 hash 12ee7e414f1b4f4386e0bcabcfa0fa22  mergedBySeer=True  seerMatchDistance=0.0012
+  issue 7894741143 hash 246562faf0c08cf9b3fb4c03003df5e2  mergedBySeer=False
+  Same issue: yes
+  Different hashes. Seer merged them.
+
+Case: struct-names-long-stack
+  A top frame: `UScrollHandler::SwitchText'::`2'::FLocal::Run
+  B top frame: UScrollHandler::SwitchText::__l2::FLocal::Run
+  A: event 2b25947c1b044890b038a69d436abc85  issue 7894743119  hash bbfcaddd21208b471d3ff82d6727f776
+  B: event 99311a36187448c494c79d46cd637f0b  issue 7894743119  hash 4ed8ed432099b8a61b752c2c62beb3f1
+  issue 7894743119 hash 4ed8ed432099b8a61b752c2c62beb3f1  mergedBySeer=True  seerMatchDistance=0.0098
+  issue 7894743119 hash bbfcaddd21208b471d3ff82d6727f776  mergedBySeer=False
+  Same issue: yes
+  Different hashes. Seer merged them, with a distance of 0.0098. The limit is 0.01.
+
+Case: three-frames-differ-long-stack
+  A top frame: `UChatPanel::Refresh'::`2'::FRowBuilder::Measure
+  B top frame: UChatPanel::Refresh::__l2::FRowBuilder::Measure
+  A: event ff45562383ea43bab4f5933e12a42cc6  issue 7894744943  hash d1b0414c437c4ecd5e3a30d037faafa4
+  B: event 4fc0266cd74b44a689e7c26c5934e460  issue 7894744943  hash 93ca38a6ed1a8831d5535745eff89319
+  issue 7894744943 hash 93ca38a6ed1a8831d5535745eff89319  mergedBySeer=True  seerMatchDistance=0.0064
+  issue 7894744943 hash d1b0414c437c4ecd5e3a30d037faafa4  mergedBySeer=False
+  Same issue: yes
+  Different hashes. Seer merged them.
+
+Raw data: results/raw/sentry-io-names/

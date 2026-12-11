@@ -1,0 +1,426 @@
+{
+  "id": "7894722068",
+  "shareId": null,
+  "shortId": "MSVC-LAMBDA-NAMES-2",
+  "title": "URGIHandler::SwitchText::__l2::Local::Run",
+  "culprit": "",
+  "permalink": "https://prawesh-org.sentry.io/issues/7894722068/",
+  "logger": null,
+  "level": "error",
+  "status": "unresolved",
+  "statusDetails": {},
+  "substatus": "new",
+  "isPublic": false,
+  "platform": "native",
+  "project": {
+    "id": "4512583100006400",
+    "name": "msvc-lambda-names",
+    "slug": "msvc-lambda-names",
+    "platform": "native"
+  },
+  "type": "error",
+  "metadata": {
+    "value": "Fatal Error: EXCEPTION_ACCESS_VIOLATION_WRITE / 0x10",
+    "type": "EXCEPTION_ACCESS_VIOLATION_WRITE / 0x10",
+    "synthetic": true,
+    "filename": "crash.cpp",
+    "function": "URGIHandler::SwitchText::__l2::Local::Run",
+    "in_app_frame_mix": "system-only",
+    "sdk": {
+      "name": "minidump.unknown",
+      "name_normalized": "other"
+    },
+    "initial_priority": 75,
+    "title": null
+  },
+  "numComments": 0,
+  "assignedTo": null,
+  "isBookmarked": false,
+  "isSubscribed": false,
+  "subscriptionDetails": null,
+  "hasSeen": false,
+  "annotations": [],
+  "issueType": "error",
+  "issueCategory": "error",
+  "priority": "high",
+  "priorityLockedAt": null,
+  "seerFixabilityScore": null,
+  "seerAutofixLastTriggered": null,
+  "seerExplorerAutofixLastTriggered": null,
+  "isUnhandled": true,
+  "count": "2",
+  "userCount": 0,
+  "firstSeen": "2026-12-11T12:16:45Z",
+  "lastSeen": "2026-12-11T12:17:00Z",
+  "firstRelease": {
+    "id": 2145866540,
+    "version": "msvc-lambda-names-test",
+    "status": "open",
+    "shortVersion": "msvc-lambda-names-test",
+    "versionInfo": {
+      "package": null,
+      "version": {
+        "raw": "msvc-lambda-names-test"
+      },
+      "description": "msvc-lambda-names-test",
+      "buildHash": null
+    },
+    "ref": null,
+    "url": null,
+    "dateReleased": null,
+    "dateCreated": "2026-12-11T12:17:00Z",
+    "data": {},
+    "newGroups": 2,
+    "owner": null,
+    "commitCount": 0,
+    "lastCommit": null,
+    "deployCount": 0,
+    "lastDeploy": null,
+    "authors": [],
+    "projects": [
+      {
+        "id": 4512583100006400,
+        "slug": "msvc-lambda-names",
+        "name": "msvc-lambda-names",
+        "newGroups": 2,
+        "platform": "native",
+        "platforms": [],
+        "hasHealthData": false
+      }
+    ],
+    "firstEvent": "2026-12-11T12:17:00Z",
+    "lastEvent": "2026-12-11T12:17:00Z",
+    "currentProjectMeta": {},
+    "userAgent": null
+  },
+  "lastRelease": {
+    "id": 2145866540,
+    "version": "msvc-lambda-names-test",
+    "status": "open",
+    "shortVersion": "msvc-lambda-names-test",
+    "versionInfo": {
+      "package": null,
+      "version": {
+        "raw": "msvc-lambda-names-test"
+      },
+      "description": "msvc-lambda-names-test",
+      "buildHash": null
+    },
+    "ref": null,
+    "url": null,
+    "dateReleased": null,
+    "dateCreated": "2026-12-11T12:17:00Z",
+    "data": {},
+    "newGroups": 2,
+    "owner": null,
+    "commitCount": 0,
+    "lastCommit": null,
+    "deployCount": 0,
+    "lastDeploy": null,
+    "authors": [],
+    "projects": [
+      {
+        "id": 4512583100006400,
+        "slug": "msvc-lambda-names",
+        "name": "msvc-lambda-names",
+        "newGroups": 2,
+        "platform": "native",
+        "platforms": [],
+        "hasHealthData": false
+      }
+    ],
+    "firstEvent": "2026-12-11T12:17:00Z",
+    "lastEvent": "2026-12-11T12:17:00Z",
+    "currentProjectMeta": {},
+    "userAgent": null
+  },
+  "tags": [
+    {
+      "key": "build",
+      "name": "Build",
+      "totalValues": 2
+    },
+    {
+      "key": "crash_in",
+      "name": "Crash In",
+      "totalValues": 2
+    },
+    {
+      "key": "handled",
+      "name": "Handled",
+      "totalValues": 2
+    },
+    {
+      "key": "interface_type",
+      "name": "Interface Type",
+      "totalValues": 2
+    },
+    {
+      "key": "level",
+      "name": "Level",
+      "totalValues": 2
+    },
+    {
+      "key": "mechanism",
+      "name": "Mechanism",
+      "totalValues": 2
+    },
+    {
+      "key": "os.name",
+      "name": "Os.Name",
+      "totalValues": 2
+    },
+    {
+      "key": "release",
+      "name": "Release",
+      "totalValues": 2
+    }
+  ],
+  "activity": [
+    {
+      "id": "1583058235",
+      "commentId": null,
+      "user": null,
+      "sentry_app": null,
+      "type": "first_seen",
+      "source": "system",
+      "data": {
+        "priority": "high"
+      },
+      "dateCreated": "2026-12-11T12:17:00Z"
+    }
+  ],
+  "seenBy": [],
+  "participants": [],
+  "userReportCount": 0,
+  "stats": {
+    "24h": [
+      [
+        1796907600,
+        0
+      ],
+      [
+        1796911200,
+        0
+      ],
+      [
+        1796914800,
+        0
+      ],
+      [
+        1796918400,
+        0
+      ],
+      [
+        1796922000,
+        0
+      ],
+      [
+        1796925600,
+        0
+      ],
+      [
+        1796929200,
+        0
+      ],
+      [
+        1796932800,
+        0
+      ],
+      [
+        1796936400,
+        0
+      ],
+      [
+        1796940000,
+        0
+      ],
+      [
+        1796943600,
+        0
+      ],
+      [
+        1796947200,
+        0
+      ],
+      [
+        1796950800,
+        0
+      ],
+      [
+        1796954400,
+        0
+      ],
+      [
+        1796958000,
+        0
+      ],
+      [
+        1796961600,
+        0
+      ],
+      [
+        1796965200,
+        0
+      ],
+      [
+        1796968800,
+        0
+      ],
+      [
+        1796972400,
+        0
+      ],
+      [
+        1796976000,
+        0
+      ],
+      [
+        1796979600,
+        0
+      ],
+      [
+        1796983200,
+        0
+      ],
+      [
+        1796986800,
+        0
+      ],
+      [
+        1796990400,
+        2
+      ],
+      [
+        1796994000,
+        0
+      ]
+    ],
+    "30d": [
+      [
+        1794355200,
+        0
+      ],
+      [
+        1794441600,
+        0
+      ],
+      [
+        1794528000,
+        0
+      ],
+      [
+        1794614400,
+        0
+      ],
+      [
+        1794700800,
+        0
+      ],
+      [
+        1794787200,
+        0
+      ],
+      [
+        1794873600,
+        0
+      ],
+      [
+        1794960000,
+        0
+      ],
+      [
+        1795046400,
+        0
+      ],
+      [
+        1795132800,
+        0
+      ],
+      [
+        1795219200,
+        0
+      ],
+      [
+        1795305600,
+        0
+      ],
+      [
+        1795392000,
+        0
+      ],
+      [
+        1795478400,
+        0
+      ],
+      [
+        1795564800,
+        0
+      ],
+      [
+        1795651200,
+        0
+      ],
+      [
+        1795737600,
+        0
+      ],
+      [
+        1795824000,
+        0
+      ],
+      [
+        1795910400,
+        0
+      ],
+      [
+        1795996800,
+        0
+      ],
+      [
+        1796083200,
+        0
+      ],
+      [
+        1796169600,
+        0
+      ],
+      [
+        1796256000,
+        0
+      ],
+      [
+        1796342400,
+        0
+      ],
+      [
+        1796428800,
+        0
+      ],
+      [
+        1796515200,
+        0
+      ],
+      [
+        1796601600,
+        0
+      ],
+      [
+        1796688000,
+        0
+      ],
+      [
+        1796774400,
+        0
+      ],
+      [
+        1796860800,
+        0
+      ],
+      [
+        1796947200,
+        2
+      ]
+    ]
+  }
+}

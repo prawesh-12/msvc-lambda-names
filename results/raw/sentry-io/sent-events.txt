@@ -1,0 +1,4 @@
+noinline struct 211a1fe9-91a5-46d7-ab6b-c0861e1f2a50
+noinline lambda 4c9d36ea-cab5-4593-8206-803557fcdc69
+inline struct 59a81c56-9cc0-4efe-9332-811bc404fab2
+inline lambda a1790902-b5e6-45fc-ac4e-767fa40822a8

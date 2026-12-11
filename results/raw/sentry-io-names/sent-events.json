@@ -1,0 +1,78 @@
+[
+  {
+    "case": "screenshot-names-short-stack",
+    "A": {
+      "event_id": "91a90a9af4b64a8b8b4847567798bb69",
+      "top_frames": [
+        "main",
+        "URGIFriendsScrollingTextHandler::SwitchText",
+        "URGIFriendsScrollingTextHandler::SwitchText::__l8::<T>::operator()"
+      ]
+    },
+    "B": {
+      "event_id": "9b2985fefec148b8b2ef1520c5be4483",
+      "top_frames": [
+        "main",
+        "URGIFriendsScrollingTextHandler::SwitchText",
+        "`URGIFriendsScrollingTextHandler::SwitchText'::`8'::<T>::operator()"
+      ]
+    }
+  },
+  {
+    "case": "backtick-only-long-stack",
+    "A": {
+      "event_id": "672d653265164d19ad41bb524276f566",
+      "top_frames": [
+        "UBacktickWidget::NativeTick",
+        "UBacktickWidget::UpdateText",
+        "`FBacktickHelper::Run"
+      ]
+    },
+    "B": {
+      "event_id": "90a5a71b99e04f41ae227eac5f81ab56",
+      "top_frames": [
+        "UBacktickWidget::NativeTick",
+        "UBacktickWidget::UpdateText",
+        "FBacktickHelper::Run"
+      ]
+    }
+  },
+  {
+    "case": "struct-names-long-stack",
+    "A": {
+      "event_id": "2b25947c1b044890b038a69d436abc85",
+      "top_frames": [
+        "UScrollWidget::UpdateText",
+        "UScrollHandler::SwitchText",
+        "`UScrollHandler::SwitchText'::`2'::FLocal::Run"
+      ]
+    },
+    "B": {
+      "event_id": "99311a36187448c494c79d46cd637f0b",
+      "top_frames": [
+        "UScrollWidget::UpdateText",
+        "UScrollHandler::SwitchText",
+        "UScrollHandler::SwitchText::__l2::FLocal::Run"
+      ]
+    }
+  },
+  {
+    "case": "three-frames-differ-long-stack",
+    "A": {
+      "event_id": "ff45562383ea43bab4f5933e12a42cc6",
+      "top_frames": [
+        "`UChatPanel::Refresh'::`2'::FRowBuilder::Build",
+        "`UChatPanel::Refresh'::`2'::FRowBuilder::AddLine",
+        "`UChatPanel::Refresh'::`2'::FRowBuilder::Measure"
+      ]
+    },
+    "B": {
+      "event_id": "4fc0266cd74b44a689e7c26c5934e460",
+      "top_frames": [
+        "UChatPanel::Refresh::__l2::FRowBuilder::Build",
+        "UChatPanel::Refresh::__l2::FRowBuilder::AddLine",
+        "UChatPanel::Refresh::__l2::FRowBuilder::Measure"
+      ]
+    }
+  }
+]
