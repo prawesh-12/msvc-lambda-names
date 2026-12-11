@@ -21,6 +21,7 @@ static LONG WINAPI WriteDump(EXCEPTION_POINTERS* info) {
 }
 
 volatile int* g_null = nullptr;
+volatile int* g_null2 = nullptr;
 
 struct URGIHandler {
     __declspec(noinline) void SwitchText(int mode) {
@@ -28,14 +29,16 @@ struct URGIHandler {
         struct Local {
             void Run(int x) {
                 std::printf("local %d\n", x);
-                *g_null = x;  // crash here (mode 1)
+                g_null[x + 3] = x * 7;  // crash here (mode 1)
+                std::printf("local after %d\n", x);
             }
         };
 
         // generic lambda inside a member function
         auto generic = [](auto x) {
             std::printf("generic %d\n", (int)x);
-            *g_null = (int)x;  // crash here (mode 2)
+            g_null2[x + 11] = (int)x * 13;  // crash here (mode 2)
+            std::printf("generic after %d\n", (int)x);
         };
 
         if (mode == 1) Local{}.Run(mode);
